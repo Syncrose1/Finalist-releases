@@ -45,7 +45,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from . import auth, config, dfs
-from . import voice_setup, tunnel, worked
+from . import voice_setup, tunnel, worked, cse_clips, cse_mark
 from . import stations as sim
 from . import moderation
 
@@ -601,6 +601,19 @@ class Handler(BaseHTTPRequestHandler):
             if rel not in names:
                 return self.send_json(404, {"error": "not found"})
             return self.send_file(Path(CFG["school"]).expanduser() / rel)
+        if path.startswith("/v1/cse/clip/"):
+            # a CSE practice paper's clip, voiced once (1 Dec 2026): its line index, then each line's audio
+            if not w.privileged:
+                return self.send_json(403, {"error": "The voiced clips are for privileged accounts."})
+            parts = path[len("/v1/cse/clip/"):].split("/")
+            if not re.fullmatch(r"[\w-]+", parts[0] or ""):
+                return self.send_json(404, {"error": "not found"})
+            if len(parts) == 1:
+                idx = cse_clips.index(parts[0])
+                return self.send_json(200, idx) if idx else self.send_json(404, {"error": "not voiced"})
+            if len(parts) == 2 and re.fullmatch(r"\d{3}\.ogg", parts[1]):
+                return self.send_file(Path(CFG["data"]).expanduser() / "cse_clips" / parts[0] / parts[1])
+            return self.send_json(404, {"error": "not found"})
         if path == "/v1/worked" or path.startswith("/v1/worked/"):
             # worked example runs (1 Dec 2026): a student Claude's legitimately marked run of a station, voiced once and cached
             if not w.privileged:
@@ -732,6 +745,11 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(403, {"error": "Claude on this node is its owner's. A friend can use it when the owner shares it with their Finalist account."})
         if path == "/v1/drill/check":
             return self.drill_check(b)
+        if path == "/v1/cse/mark":              # the CSE examiner marks a practice paper's neat page (1 Dec 2026)
+            try:
+                return self.send_json(200, cse_mark.mark(CFG["model"], b.get("paper") or {}, b.get("answer") or ""))
+            except Exception as e:
+                return self.send_json(500, {"error": f"The examiner couldn't mark it: {e}"})
         if path.startswith("/v1/station/"):
             return self.station(path[len("/v1/station/"):], b, w, d)
         return self.send_json(404, {"error": "not found"})
