@@ -21,6 +21,7 @@ Bearer token; the node checks it with Supabase (auth.py) before anything else. P
 import json
 import os
 import random
+import re
 import ssl
 
 # A frozen node (PyInstaller, built on Ubuntu in CI) carries its own OpenSSL, which looks for CA certificates where
@@ -44,7 +45,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from . import auth, config, dfs
-from . import voice_setup, tunnel
+from . import voice_setup, tunnel, worked
 from . import stations as sim
 from . import moderation
 
@@ -172,7 +173,8 @@ def content():
 FILE_LABEL = {"question": "Question", "video": "Video", "answer": "Model answer", "booklet": "Answer booklet", "info": "Info booklet",
               "values": "Normal values", "chart": "Chart", "guidance": "Guidance", "tto": "TTO form", "syringe": "Syringe driver"}
 DOC_TYPES = {".pdf": "application/pdf", ".mp4": "video/mp4", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
-             ".md": "text/plain; charset=utf-8", ".txt": "text/plain; charset=utf-8"}
+             ".pptx": "application/vnd.openxmlformats-officedocument.presentationml.presentation",
+             ".md": "text/plain; charset=utf-8", ".txt": "text/plain; charset=utf-8", ".ogg": "audio/ogg"}
 
 
 def school_files(station_id):
@@ -181,19 +183,28 @@ def school_files(station_id):
     base = Path(CFG["school"]).expanduser()
     if not base.is_dir():
         return []
-    out = []
+    out, seen = [], set()
     try:
         entry = json.loads(Path(CFG["school_index"]).expanduser().read_text())["stations"].get(station_id) or {}
     except (OSError, ValueError):
         entry = {}
     for r in entry.get("resources") or []:
-        if r.get("path") and (base / r["path"]).is_file():
+        if r.get("path") and (base / r["path"]).is_file() and r["path"] not in seen:
+            seen.add(r["path"])
             out.append({"kind": r.get("kind") or "pdf", "title": r.get("title") or Path(r["path"]).stem, "path": r["path"],
                         "transcript": r.get("transcript"), "duration": r.get("duration"), "yours": bool(r.get("yours"))})
     station = next((x for x in (circuit() or {}).get("stations", []) if x["id"] == station_id), {})
     for key, rel in (station.get("files") or {}).items():
-        if (base / rel).is_file():
-            out.append({"kind": "video" if key == "video" else "pdf", "title": FILE_LABEL.get(key, key), "path": rel})
+        if rel in seen or not (base / rel).is_file():
+            continue
+        seen.add(rel)
+        item = {"kind": "video" if key == "video" else "pdf", "title": FILE_LABEL.get(key, key), "path": rel}
+        # A circuit video has no transcript field. The sibling markdown, when it exists, is that transcript.
+        if key == "video":
+            tr = Path(rel).with_suffix(".md")
+            if (base / tr).is_file():
+                item["transcript"] = str(tr)
+        out.append(item)
     return out
 
 
@@ -590,6 +601,30 @@ class Handler(BaseHTTPRequestHandler):
             if rel not in names:
                 return self.send_json(404, {"error": "not found"})
             return self.send_file(Path(CFG["school"]).expanduser() / rel)
+        if path == "/v1/worked" or path.startswith("/v1/worked/"):
+            # worked example runs (1 Dec 2026): a student Claude's legitimately marked run of a station, voiced once and cached
+            if not w.privileged:
+                return self.send_json(403, {"error": "Worked runs are for privileged accounts."})
+            wdir = Path(CFG["data"]).expanduser() / "worked"
+            if path == "/v1/worked":
+                return self.send_json(200, {"runs": [r for r in worked.listing() if r.get("station") == q.get("station") and r.get("voiced")]})
+            parts = path[len("/v1/worked/"):].split("/")
+            if not re.fullmatch(r"[\w-]+", parts[0] or ""):
+                return self.send_json(404, {"error": "not found"})
+            if len(parts) == 1:
+                try:
+                    r = json.loads((wdir / f"{parts[0]}.json").read_text())
+                    idx = json.loads((wdir / "audio" / parts[0] / "index.json").read_text())
+                except (OSError, ValueError):
+                    return self.send_json(404, {"error": "not found"})
+                fb = r.get("feedback") or {}
+                return self.send_json(200, {"id": r["id"], "station": r["station"], "title": r["title"], "brief": r["brief"],
+                                            "turns": r["turns"], "audio": idx["lines"], "total": idx["total"],
+                                            "grade": fb.get("grade"), "score": fb.get("score"), "verdict": fb.get("verdict"),
+                                            "consultation": fb.get("consultation"), "diagnosis": (r.get("case") or {}).get("diagnosis")})
+            if len(parts) == 3 and parts[1] == "audio" and re.fullmatch(r"\d{3}\.ogg", parts[2]):
+                return self.send_file(wdir / "audio" / parts[0] / parts[2])
+            return self.send_json(404, {"error": "not found"})
         if path == "/v1/moderation":            # the owner's queue of reported runs (11 Nov 2026)
             if not w.owner:
                 return self.send_json(403, {"error": "Moderation is for the node's owner."})

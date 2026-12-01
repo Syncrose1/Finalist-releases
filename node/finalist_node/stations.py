@@ -370,8 +370,23 @@ CONSULTATION_SCALE = ["Well below the expected standard", "Borderline", "Satisfa
 PATIENT_SCALE = ["Below expectations", "Satisfactory", "Highly satisfactory"]
 
 
+# What the history frame's letters mean, as every history card teaches them (src/lib/content/recall.ts FRAMES). The
+# station's own entry carries only its fill-ins, so without this the case writer and the examiner couldn't see that
+# LOST, the summary-back and the presentation are taught (1 Dec 2026: a worked run's audit flagged them as "not on the card").
+HISTORY_FRAME = ("- The shared history frame, as taught on every history card: WIND = Wash, Introduce (name, role), Name and DOB, "
+                 "explain and consent, then an open question; SOCRATES = Site, Onset, Character, Radiation, Associated, Timing, "
+                 "Exacerbating/relieving, Severity; Killers = the dangerous causes of this complaint, ruled in or out as one block; "
+                 "PDFS = Past medical and surgical, Drugs with allergies, Family, Social (LOST: living and day-to-day function, "
+                 "occupation, substances, travel); SAWTEMA = Sleep, Appetite, Weight, Temperature, Energy, Mood, Allergies; "
+                 "ICE = Ideas, Concerns, Expectations, asked and responded to; Systems = a quick screen of the other systems; "
+                 "ETDSN = summarise back and check nothing is missed, thank them, next steps, then present to the examiner "
+                 "(one-liner, differential, plan).")
+
+
 def _notes(entry):
     lines = []
+    if any((s.get("title") or "").lower().startswith("the history frame") for s in entry.get("sections") or []):
+        lines.append(HISTORY_FRAME)
     if entry.get("summary"):
         lines.append(entry["summary"])
     for s in entry.get("sections") or []:
@@ -924,7 +939,7 @@ MARK_SYSTEM = """You are an experienced examiner for Southampton's final-year CP
 - B, good: fluent and patient-centred, few omissions, a well-reasoned differential. Typically about 70-80% (a published "good" benchmark: 81%).
 - A, excellent: polished, comprehensive within the time, responsive to cues throughout. Typically 80%+.
 - E, borderline fail: misses enough that you can't be confident they're safe, or a muddled structure; typically 40-50%. F, clear fail: unsafe, or the task was not done; typically under 40%.
-No one completes every item in 9 minutes, and examiners aren't looking for perfection: they judge whether the candidate did ENOUGH to be a safe, competent FY1, and expert clinicians themselves score below juniors on checklists because they skip what isn't needed (Hodges et al. 1999), which is why UK schools set the pass mark at what a borderline candidate actually does (borderline regression), not at the full list. So: a stated plan or intention ('I'll arrange some pain relief', 'I'd examine him') is done, never marked down for not being acted out or detailed; acknowledging a practical worry and moving on fully answers it in a history station; and an item covered in substance elsewhere in the consultation is done. Don't grade more than one letter below what the score and these anchors suggest unless you name the reason in the verdict (a pass/fail miss, or a genuine safety concern). For a communication station, the communication anchors in the note before the JSON replace the checklist-percentage anchors. Reply with JSON only."""
+No one completes every item in 9 minutes, and examiners aren't looking for perfection: they judge whether the candidate did ENOUGH to be a safe, competent FY1, and expert clinicians themselves score below juniors on checklists because they skip what isn't needed (Hodges et al. 1999), which is why UK schools set the pass mark at what a borderline candidate actually does (borderline regression), not at the full list. So: a stated plan or intention ('I'll arrange some pain relief', 'I'd examine him') is done, never marked down for not being acted out or detailed; acknowledging a practical worry and moving on fully answers it in a history station; and an item covered in substance elsewhere in the consultation is done. Grade from the band the score falls in. Grade BELOW that band only for a reason you name in the verdict that is one of: a critical (pass/fail) item missed, a genuine safety concern, or a consultation mark of 3 or less. Ordinary omissions are already counted in the score, so they are never a reason to drop a letter on top of it (1 Dec 2026: a 90% history with good consultation skills, no critical miss and a highly satisfied patient was graded B for 'small gaps'; that is an A). For a communication station, the communication anchors in the note before the JSON replace the checklist-percentage anchors. Reply with JSON only."""
 
 MARK_PROMPT = """STATION: {title}
 BRIEF: {brief}

@@ -611,10 +611,14 @@ class Conn:
         JOBS.put({"voice": v, "text": m.get("text") or "", "emit": emit, "conn": self, "at": time.monotonic(),
                   "done": lambda err: self.send({"type": "spoken", "id": sid, **({"error": err} if err else {})})})
 
-    def pick(self, patient):
+    def pick(self, patient, fixed=None):
         """A patient voice of the right sex, at random, so stations don't all sound alike; the examiner's
-        own steady voice, never used for a patient."""
+        own steady voice, never used for a patient. `fixed` (a worked example run, 1 Dec 2026) names the voice
+        for each role outright, including the candidate's, so a rendered run keeps its voices."""
         import random
+        if isinstance(fixed, dict) and fixed and all(v in ENGINE.voices for v in fixed.values()):
+            self.voices = {str(k): str(v) for k, v in fixed.items()}
+            return self.voices
         sex = (patient or {}).get("sex")
         vs = ENGINE.voices.values()
         pats = [v for v in vs if v.get("role") == "patient"] or list(vs)
@@ -654,7 +658,7 @@ async def handle(ws):
                 # terms 95%); the sentence frames them, and covers a station with no list
                 c.prompt = "A medical conversation that contains medical and scientific terminology." + \
                     (" Terms: " + "; ".join(terms) + "." if terms else "")
-                await ws.send(json.dumps({"type": "ready", "rate": RATE, "voices": c.pick(m.get("patient"))}))
+                await ws.send(json.dumps({"type": "ready", "rate": RATE, "voices": c.pick(m.get("patient"), m.get("voices"))}))
             elif m.get("type") == "speak":
                 c.speak(m)
             elif m.get("type") == "ptt_start":

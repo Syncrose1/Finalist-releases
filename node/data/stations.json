@@ -953,6 +953,13 @@
 ]
 },
 {
+"title": "Past and vascular history",
+"items": [
+"**Vascular risk**: AF, previous MI, claudication, hypertension, diabetes, smoking. An older patient with vascular disease and severe pain is **mesenteric ischaemia or a leaking AAA** until proven otherwise",
+"Previous abdominal surgery (adhesions, obstruction), hernias, gallstones, IBD"
+]
+},
+{
 "title": "By location",
 "items": [
 "RUQ: biliary (Murphy’s), hepatitis",
@@ -981,6 +988,7 @@
 "items": [
 "**FBC and CRP**: WCC over 10 or neutrophils over 75% with CRP over 7 mg/L suggests appendicitis, but normal values don't exclude it (CKS Appendicitis)",
 "**LFTs** for suspected gallstones (NICE CG188 1.1.1); **amylase or lipase**, liver and renal function for pancreatitis (CKS Pancreatitis, acute)",
+"Suspected mesenteric ischaemia: **lactate** on a blood gas, though a normal lactate early on does not exclude it (standard surgical practice: no UK guideline)",
 "Upper GI bleed: the **Blatchford score** at first assessment (NICE CG141 1.1.1)"
 ]
 },
@@ -988,6 +996,7 @@
 "title": "Next steps after the whistle: Imaging",
 "items": [
 "Appendicitis: **ultrasound first** in children and pregnant or breastfeeding women; CT or MRI are the most definitive (CKS Appendicitis)",
+"Suspected mesenteric ischaemia: **urgent CT angiography**, with the surgical and vascular teams (standard surgical practice: no UK guideline)",
 "Gallstones: **abdominal ultrasound** with the LFTs; MRCP if the duct is dilated or the LFTs are abnormal and no duct stones were seen (NICE CG188 1.1.1–1.1.2)",
 "Renal colic: **low-dose non-contrast CT within 24 hours** in adults; ultrasound if pregnant, and first-line in children (NICE NG118 1.1.1–1.1.2)",
 "Positive pregnancy test with pain or tenderness: **refer immediately** to the early pregnancy assessment service for a transvaginal ultrasound (NICE NG126 1.4.7, 1.5.1)"
@@ -1028,6 +1037,14 @@
 [
 "Renal colic",
 "Loin-to-groin colicky pain, haematuria, can’t lie still"
+],
+[
+"Mesenteric ischaemia",
+"Older, AF or vascular disease; severe pain out of proportion to a soft abdomen; pain after meals and weight loss if chronic"
+],
+[
+"Leaking or ruptured AAA",
+"Over 65, smoker; abdominal or back pain with collapse or faintness; a pulsatile mass"
 ],
 [
 "Ectopic pregnancy",
@@ -1370,7 +1387,8 @@
 "title": "S — Setting",
 "items": [
 "Private room, sit down, no interruptions (bleep away), offer a chaperone/relative",
-"Introduce yourself, confirm identity, check who they’d like present"
+"Introduce yourself, confirm identity, check who they’d like present",
+"State the **purpose** and ask **permission**: “I’ve come to talk about the results of your colonoscopy. Is now an OK time?”"
 ]
 },
 {
@@ -1397,13 +1415,15 @@
 "title": "E — Emotions",
 "items": [
 "Respond to the emotion — “I can see this is a shock.” Allow **silence**; offer tissues",
-"Acknowledge and validate; don’t rush to reassure"
+"Acknowledge and validate; don’t rush to reassure",
+"**Notice and explore cues**: a relative mentioned in passing, a look, a pause. “You mentioned your dad. What happened with him?” Cues carry marks and usually hold their biggest fear"
 ]
 },
 {
 "title": "S — Strategy & summary",
 "items": [
 "Give a clear plan and next steps; check understanding",
+"**Honest hope without promising**: share the good findings (“the scan shows no spread”) and the aim of treatment (“the aim is to cure it”), without a guarantee",
 "Offer written information, support and a point of contact; safety-net; arrange follow-up"
 ]
 }
@@ -3197,7 +3217,7 @@
 "Present in the same order every time — it reads as competence.",
 "Quote the patient for mood (“I feel empty”).",
 "Always the risk assessment, and a plan for it (crisis team, senior).",
-"The CSE Paper A asks for exactly this write-up — practise both."
+"The CSE mental-state task is this examination written from a video. Either audio-visual slot can ask for it."
 ]
 },
 "alcohol-hx": {
@@ -3750,44 +3770,98 @@
 ]
 },
 "cse-rx-read": {
-"summary": "Write a safe, legal, unambiguous prescription — an inpatient drug chart from a guideline and BNF excerpts, or discharge medicines (a TTO) — as an FY1 would. 20 minutes, BNF allowed.",
+"summary": "The usual written practical: complete one of three charts the school says to learn. This page is the Southampton paper chart, not the PSA screen. You are marked on **safe and correct prescribing** and on **accurate completion of every box**. Doses come from the BNF or the guidance in the pack; the fixed rules here are proportions and legal requirements, not doses.",
 "sections": [
 {
-"title": "Before writing",
+"title": "Decisions before any drug name",
 "items": [
-"Patient details on every sheet: name, DOB, hospital number, address, ward",
-"**Allergies** (and the reaction) first — then weight and renal/hepatic function",
-"Read the guideline or the notes for what to continue, stop or change, and why"
+"Review what is already prescribed: is it still indicated? A drug another doctor wrote is not automatically right.",
+"Allergy and the reaction (class effects matter: a penicillin allergy removes amoxicillin and co-amoxiclav). Contraindications. Interactions, including smoking, and what you will change. Pregnancy and other groups: in a pregnancy stem, read the BNF pregnancy line first.",
+"A patient’s own request can be wrong. If the drug is contraindicated, do not prescribe it, and say why on the rationale page.",
+"Route. Which medicines to hold and which to switch when nil by mouth.",
+"Monitoring, and what you will tell the patient. The prescriber is legally responsible for the line.",
+"A chart is incomplete without what is still needed: regular medicines, VTE prophylaxis, analgesia, a laxative beside a regular opioid, an anti-emetic when one is needed.",
+"When the paper supplies a guideline, follow it, even where you know a newer one: you are marked on the pack."
 ]
 },
 {
-"title": "Every prescription",
+"title": "The inpatient chart (“Drug Prescription & Administration Chart”)",
 "items": [
-"**Generic** name, dose, route, frequency, start date; duration for antibiotics and short courses",
-"No abbreviations for units or micrograms; legible; signed, dated, bleep",
-"PRN: the indication, the dose, the minimum interval and the **maximum in 24 hours**",
-"Don't forget: VTE prophylaxis, regular medicines, analgesia, laxatives with opioids, anti-emetics"
+"**Front sheet.** Hospital, ward, gender, consultant, date chart written, chart number (“1 of 1”), weight in kg and height **in metres**; the patient details or addressograph (name, address, hospital number, date of birth). If the stem gives an NHS number and no hospital number, put each in the box the stem names.",
+"**Drug allergies.** The drug and the reaction, or “None Known”, or “Unobtainable”; signed and dated.",
+"**Once-only and stat doses.** Date, drug, dose, route, time, prescriber’s signature.",
+"**As required page.** Drug (approved name), dose, route, start date, **maximum frequency or dose**, signature, bleep, print name, and the indication in additional information.",
+"**Regular page.** Drug, dose, additional information (including the course length), route, signature, print name and designation, date, bleep. The administration times are pre-printed as 09.00, 13.00, 17.00 and 21.00: **circle the ones you want**. Four times a day is all four; twice a day is usually 09.00 and 21.00.",
+"The chart’s own rules: print clearly with approved names; avoid abbreviations; no trailing zero and always a leading zero (0.5 mg, never 5.0 mg); 24-hour clock; specify course length; specify route (IV, SC, IM, NG and NJ are acceptable; epidural and intrathecal in full); write “units” and “micrograms” in full; cross off and rewrite an alteration; cross off, sign and date a stopped drug; “X” for an omitted dose; cross-refer to the anticoagulant or diabetic chart.",
+"**Ending a course:** give the course length in additional information, or cross off the remaining administration boxes from the day after the last date. Stop a drug by crossing it off, then signing and dating it.",
+"Use the name, bleep number and dates the stem gives you. Do not sign your own name. Copy data exactly: a wrong bleep or date is visible."
 ]
 },
 {
-"title": "Controlled drugs (TTO)",
+"title": "The rationale page",
 "items": [
-"Drug, **form**, **strength**, dose, and the **total quantity in words and figures** (“56 (fifty-six) 30 mg capsules”)",
-"Patient name and address; prescriber signature and date; valid for 28 days"
+"Where the paper asks for it, list each change you made in its own box, then write a rationale of one or two sentences (bullet points are acceptable). The boxes number five, and spares are fine.",
+"Include what you chose not to prescribe: “Ibuprofen not prescribed despite the patient’s request: avoid in the third trimester.”",
+"The strongest rationale names the reason the other options were removed (for example allergy removed one, pregnancy removed another)."
 ]
 },
 {
-"title": "Syringe driver (CSCI over 24 h)",
+"title": "The TTO (“Medicines on Discharge”)",
 "items": [
-"Each drug, its dose over 24 hours, the diluent (usually water for injection) and the volume; the start time",
-"Breakthrough doses prescribed separately as PRN (often about a sixth of the 24-hour opioid dose)"
+"**Header.** Hospital, ward, date to be discharged (am or pm), hospital transport tick, child-resistant closure, collection from pharmacy, discharged to; hospital number, surname, forenames, address, date of birth.",
+"**Table.** Medicine with strength and form, approved name in **block capitals**; dose; frequency; number of days; quantity. Press hard with a ball-point pen. The quantity column is pharmacy’s, but fill it for controlled drugs (words and figures) and liquids (volume).",
+"**Footer.** Signature, bleep number, date.",
+"Only what is still needed at home: stop a drug that has finished or is no longer indicated (an antibiotic course, a PRN for an acute problem, VTE prophylaxis, IV fluids), continue what is still wanted, and say if a dose or form has changed. The form has no indication column: put “when required” in the frequency.",
+"The stem states the hospital policy for the supply (for example 28 days): quantity is dose × frequency × days, in dispensable amounts.",
+"A PRN needs its maximum frequency. A regular strong opioid should come with a breakthrough opioid, a laxative and an anti-emetic if one was needed. Check the analgesic ladder: a regular strong opioid does not replace paracetamol, and paracetamol is reduced for a weight under 50 kg.",
+"A reducing course (a steroid taper) is written as a dated schedule, not “taper over eight weeks”. A drug that will be started later (for example when the steroid reaches a stated dose) is stated, with the monitoring and the blood tests needed first.",
+"Keep the identifiers the same as the chart. A transcription error costs marks."
+]
+},
+{
+"title": "A controlled drug (Schedule 2 or 3)",
+"items": [
+"The prescription needs: signature, date, indelible ink, the prescriber’s details, the dose, the form and strength, the **total quantity in words and figures**, and the patient’s name and address.",
+"The words and figures are for the **total quantity**, not the dose. The dose is written in figures and must be unambiguous (“10 mg up to four-hourly when required”, not “10 mg when required”).",
+"A Schedule 2 or 3 prescription is **valid for 28 days** from its date. The hospital’s supply policy (often 28 days, or two weeks) is a separate thing: follow the one in the stem.",
+"Example of the layout: morphine modified-release 30 mg capsules twice a day for 28 days: “Please supply a total of 56 (fifty six) 30 mg capsules”.",
+"Oral morphine solution at 10 mg in 5 mL is not subject to these requirements; give its volume."
+]
+},
+{
+"title": "The 24-hour syringe driver chart",
+"items": [
+"**Boxes.** Allergies. Patient name, date of birth, address, NHS number, ward. Then a table with columns: **Date, Drug, Dose, Frequency or duration of infusion, Route, Prescriber’s signature, Comments**.",
+"Each drug is its own row. The dose is the **total over 24 hours**, not per hour. The frequency is “over 24 hours”. The route is “subcutaneous infusion”. The **comment carries the indication**: “for pain”, “for nausea”, “for agitation”.",
+"The chart has no boxes for the diluent, the volume, the start time or a breakthrough dose. If the task asks for them, write them in Comments.",
+"The school’s example shows three palliative drugs; the layout is the lesson, not the doses.",
+"**Breakthrough** analgesia is a PRN of **one-tenth to one-sixth of the 24-hour dose** of the regular opioid.",
+"**Oral morphine to subcutaneous morphine: divide by 2.**"
+]
+},
+{
+"title": "Errors named by the faculty",
+"items": [
+"**Safety-critical** errors cost a lot of marks (the school’s example: prescribing a drug contraindicated in the third trimester because the patient asked for it, even with everything else on the line correct). **Minor** errors on their own do not downgrade you or cost many marks (the school’s example: no course length on an antibiotic).",
+"Allergy box blank, or no reaction written. A medicine still running beside a combination that already contains it (co-codamol plus paracetamol). The same analgesic written as regular and as PRN.",
+"No course length on an antibiotic. For an IV antibiotic, write the indication and a review at 48 hours with a view to an oral step-down; follow the paper if it says otherwise. No maximum frequency on a PRN.",
+"Times not circled, or circled at an hour that makes no sense (2 am for four times a day). Unsigned, or the stop unsigned. Illegible names (use capitals). Copying the previous fluid bag.",
+"Gentamicin and vancomycin: the protocol is supplied, with dosing weight and level timing, so use it and do not memorise levels."
+]
+},
+{
+"title": "Fluids, as categories",
+"items": [
+"Resuscitation, replacement of losses, and routine maintenance. A different situation gets a different bag.",
+"Each line names the fluid, the concentration, the volume, any additive (potassium chloride with its mmol), the rate or time, and the route. Use a pre-made bag; do not manipulate one.",
+"Review the patient and decide what is next: copying the previous bag is usually wrong."
 ]
 }
 ],
 "tips": [
-"Check allergies before anything else — a prescription for an allergen is a critical error.",
-"Write “units” and “micrograms” in full.",
-"Laxative with every regular opioid."
+"Write “units” and “micrograms” in full, drug names in capitals, and sign, print and date every line.",
+"The paper supplies a leaflet or guideline with BNF extracts, some of it irrelevant: find the part that applies.",
+"Where this comes from: the school’s prescribing guidance, its formative chart and model answers, and a pharmacist’s revision session. The 28-day validity is the legal rule; check the BNF if the paper words it differently."
 ]
 },
 "hand-exam": {
@@ -4355,38 +4429,50 @@
 ]
 },
 "cse-ward-round": {
-"summary": "Write the entry you would make in the notes during a post-take ward round: the key history, results, the consultant's diagnosis, a numbered plan, and the practical details that make it a legal record and keep the patient moving.",
+"summary": "The entry a stranger can act on and a coroner could read. The minimum: **who** saw the patient, **when**, **which team**, the **plan**, and a **signature**. Around that, only what changes the plan. A post-take entry also carries the **specialty triage** and an **estimated date of discharge**.",
 "sections": [
 {
-"title": "The header",
+"title": "Header",
 "items": [
-"Patient name, DOB, NHS/hospital number",
-"Date, time, **who is leading** (consultant), that it is the post-take ward round"
+"Use the details the question gives you: your name and bleep, the date and time, the consultant, the patient’s name and date of birth. Where it gives none, use the student number, never your real name.",
+"Say where and what: “Post-take ward round, Dr Smith (consultant), Medicine”, with the date and time at the left. The responsible decision-maker should be obvious."
 ]
 },
 {
-"title": "The body",
+"title": "Body",
 "items": [
-"**HPC**: the presenting symptom with the descriptors that matter (site, radiation, character, timing, what eased it), pain-free now?",
-"Relevant background only: risk factors, PMH, drugs",
-"**Results**: ECG, bloods (with trends, e.g. troponin 35 → 250), imaging — it shows the consultant reviewed them",
-"**Impression / diagnosis**",
-"**Plan**, numbered: investigations, treatment (drug, dose), referrals, monitoring, ceiling of care"
+"**Why they are here**, in two lines: the presenting complaint with the features that change the diagnosis (site, character, radiation, exertional, autonomic features, duration, what eased it). Say if they are pain free now: it matters.",
+"**Risk factors and background** that lead a reader to the same diagnosis, such as smoking, family history and relevant past history. It is not a full re-recording of the history.",
+"**A problem list**, and the hospital course only for events that changed care: an operation, intensive care, another team.",
+"**Results the consultant reviewed.** The abnormal value, the trend if two were given (for example 35 then 250), and the range if given. Imaging with its date. A normal result stays in when it makes a differential less likely. Write **reviewed**, not “normal”, when you did not see the number.",
+"**Today’s review:** how they feel, which symptoms are worse, observations and fluid balance. **VTE assessment** on a surgical entry.",
+"**Examination** as specific findings. “Normal” alone is too vague.",
+"**Impression.** A working diagnosis, always. Even if unsure, write the working hypothesis and the alternative you have not excluded.",
+"**Plan, numbered.** Investigations, treatment (drug, dose, route; say whether it is continued or started), referrals, monitoring, ceiling of care. The plan items that matter most: a scan, a discussion with another specialty, a treatment started or changed, a call to critical care. Capture any extra item added in answer to the patient’s request.",
+"**What the patient was told.**"
 ]
 },
 {
-"title": "The footer",
+"title": "Triage and discharge, which post-take entries need",
 "items": [
-"What the patient was told",
-"**Triage specialty** and **estimated date of discharge**",
-"Your name, grade, bleep, signature"
+"**Specialty triage.** Which team the patient moves to (“triage to cardiology”).",
+"**Estimated date of discharge (EDD).** Set within 24 hours of admission, with the date written.",
+"If the consultant says aloud “document that…”, write exactly that."
+]
+},
+{
+"title": "Footer",
+"items": [
+"Name, role, grade, bleep, signature, date and time. If the entry runs over, write “PTO” and head the next page “continued”."
 ]
 }
 ],
 "tips": [
-"A reader should reach the same diagnosis from your notes — without a full re-history.",
-"Write the plan as a numbered list of actions.",
-"Current ACS treatment is aspirin with ticagrelor (or prasugrel/clopidogrel) plus fondaparinux, a factor Xa inhibitor (not an LMWH, as the 2019 model answer calls it)."
+"A reader should reach the diagnosis without re-taking the history. If time is short, the plan, the specialty and the signature are the parts that must survive: better to miss what was said than to miss the plan.",
+"Leave a gap under each heading before the clip starts and write straight into it. Write large enough to read: legibility is marked.",
+"Do not write what was not said or done. If the consultant did not examine, do not invent an examination.",
+"If the task is the discharge part of the round, use the discharge-summary page. Do not merge the two.",
+"Where this comes from: the school’s post-take guidance and model entry for the triage and EDD rule; peer teaching for the headings. A full entry may overrun the clock, so the question decides which document you write."
 ]
 },
 "hip-exam": {
@@ -5183,44 +5269,98 @@
 ]
 },
 "cse-paper-c": {
-"summary": "Write a safe, legal, unambiguous prescription — an inpatient drug chart from a guideline and BNF excerpts, or discharge medicines (a TTO) — as an FY1 would. 20 minutes, BNF allowed.",
+"summary": "The usual written practical: complete one of three charts the school says to learn. This page is the Southampton paper chart, not the PSA screen. You are marked on **safe and correct prescribing** and on **accurate completion of every box**. Doses come from the BNF or the guidance in the pack; the fixed rules here are proportions and legal requirements, not doses.",
 "sections": [
 {
-"title": "Before writing",
+"title": "Decisions before any drug name",
 "items": [
-"Patient details on every sheet: name, DOB, hospital number, address, ward",
-"**Allergies** (and the reaction) first — then weight and renal/hepatic function",
-"Read the guideline or the notes for what to continue, stop or change, and why"
+"Review what is already prescribed: is it still indicated? A drug another doctor wrote is not automatically right.",
+"Allergy and the reaction (class effects matter: a penicillin allergy removes amoxicillin and co-amoxiclav). Contraindications. Interactions, including smoking, and what you will change. Pregnancy and other groups: in a pregnancy stem, read the BNF pregnancy line first.",
+"A patient’s own request can be wrong. If the drug is contraindicated, do not prescribe it, and say why on the rationale page.",
+"Route. Which medicines to hold and which to switch when nil by mouth.",
+"Monitoring, and what you will tell the patient. The prescriber is legally responsible for the line.",
+"A chart is incomplete without what is still needed: regular medicines, VTE prophylaxis, analgesia, a laxative beside a regular opioid, an anti-emetic when one is needed.",
+"When the paper supplies a guideline, follow it, even where you know a newer one: you are marked on the pack."
 ]
 },
 {
-"title": "Every prescription",
+"title": "The inpatient chart (“Drug Prescription & Administration Chart”)",
 "items": [
-"**Generic** name, dose, route, frequency, start date; duration for antibiotics and short courses",
-"No abbreviations for units or micrograms; legible; signed, dated, bleep",
-"PRN: the indication, the dose, the minimum interval and the **maximum in 24 hours**",
-"Don't forget: VTE prophylaxis, regular medicines, analgesia, laxatives with opioids, anti-emetics"
+"**Front sheet.** Hospital, ward, gender, consultant, date chart written, chart number (“1 of 1”), weight in kg and height **in metres**; the patient details or addressograph (name, address, hospital number, date of birth). If the stem gives an NHS number and no hospital number, put each in the box the stem names.",
+"**Drug allergies.** The drug and the reaction, or “None Known”, or “Unobtainable”; signed and dated.",
+"**Once-only and stat doses.** Date, drug, dose, route, time, prescriber’s signature.",
+"**As required page.** Drug (approved name), dose, route, start date, **maximum frequency or dose**, signature, bleep, print name, and the indication in additional information.",
+"**Regular page.** Drug, dose, additional information (including the course length), route, signature, print name and designation, date, bleep. The administration times are pre-printed as 09.00, 13.00, 17.00 and 21.00: **circle the ones you want**. Four times a day is all four; twice a day is usually 09.00 and 21.00.",
+"The chart’s own rules: print clearly with approved names; avoid abbreviations; no trailing zero and always a leading zero (0.5 mg, never 5.0 mg); 24-hour clock; specify course length; specify route (IV, SC, IM, NG and NJ are acceptable; epidural and intrathecal in full); write “units” and “micrograms” in full; cross off and rewrite an alteration; cross off, sign and date a stopped drug; “X” for an omitted dose; cross-refer to the anticoagulant or diabetic chart.",
+"**Ending a course:** give the course length in additional information, or cross off the remaining administration boxes from the day after the last date. Stop a drug by crossing it off, then signing and dating it.",
+"Use the name, bleep number and dates the stem gives you. Do not sign your own name. Copy data exactly: a wrong bleep or date is visible."
 ]
 },
 {
-"title": "Controlled drugs (TTO)",
+"title": "The rationale page",
 "items": [
-"Drug, **form**, **strength**, dose, and the **total quantity in words and figures** (“56 (fifty-six) 30 mg capsules”)",
-"Patient name and address; prescriber signature and date; valid for 28 days"
+"Where the paper asks for it, list each change you made in its own box, then write a rationale of one or two sentences (bullet points are acceptable). The boxes number five, and spares are fine.",
+"Include what you chose not to prescribe: “Ibuprofen not prescribed despite the patient’s request: avoid in the third trimester.”",
+"The strongest rationale names the reason the other options were removed (for example allergy removed one, pregnancy removed another)."
 ]
 },
 {
-"title": "Syringe driver (CSCI over 24 h)",
+"title": "The TTO (“Medicines on Discharge”)",
 "items": [
-"Each drug, its dose over 24 hours, the diluent (usually water for injection) and the volume; the start time",
-"Breakthrough doses prescribed separately as PRN (often about a sixth of the 24-hour opioid dose)"
+"**Header.** Hospital, ward, date to be discharged (am or pm), hospital transport tick, child-resistant closure, collection from pharmacy, discharged to; hospital number, surname, forenames, address, date of birth.",
+"**Table.** Medicine with strength and form, approved name in **block capitals**; dose; frequency; number of days; quantity. Press hard with a ball-point pen. The quantity column is pharmacy’s, but fill it for controlled drugs (words and figures) and liquids (volume).",
+"**Footer.** Signature, bleep number, date.",
+"Only what is still needed at home: stop a drug that has finished or is no longer indicated (an antibiotic course, a PRN for an acute problem, VTE prophylaxis, IV fluids), continue what is still wanted, and say if a dose or form has changed. The form has no indication column: put “when required” in the frequency.",
+"The stem states the hospital policy for the supply (for example 28 days): quantity is dose × frequency × days, in dispensable amounts.",
+"A PRN needs its maximum frequency. A regular strong opioid should come with a breakthrough opioid, a laxative and an anti-emetic if one was needed. Check the analgesic ladder: a regular strong opioid does not replace paracetamol, and paracetamol is reduced for a weight under 50 kg.",
+"A reducing course (a steroid taper) is written as a dated schedule, not “taper over eight weeks”. A drug that will be started later (for example when the steroid reaches a stated dose) is stated, with the monitoring and the blood tests needed first.",
+"Keep the identifiers the same as the chart. A transcription error costs marks."
+]
+},
+{
+"title": "A controlled drug (Schedule 2 or 3)",
+"items": [
+"The prescription needs: signature, date, indelible ink, the prescriber’s details, the dose, the form and strength, the **total quantity in words and figures**, and the patient’s name and address.",
+"The words and figures are for the **total quantity**, not the dose. The dose is written in figures and must be unambiguous (“10 mg up to four-hourly when required”, not “10 mg when required”).",
+"A Schedule 2 or 3 prescription is **valid for 28 days** from its date. The hospital’s supply policy (often 28 days, or two weeks) is a separate thing: follow the one in the stem.",
+"Example of the layout: morphine modified-release 30 mg capsules twice a day for 28 days: “Please supply a total of 56 (fifty six) 30 mg capsules”.",
+"Oral morphine solution at 10 mg in 5 mL is not subject to these requirements; give its volume."
+]
+},
+{
+"title": "The 24-hour syringe driver chart",
+"items": [
+"**Boxes.** Allergies. Patient name, date of birth, address, NHS number, ward. Then a table with columns: **Date, Drug, Dose, Frequency or duration of infusion, Route, Prescriber’s signature, Comments**.",
+"Each drug is its own row. The dose is the **total over 24 hours**, not per hour. The frequency is “over 24 hours”. The route is “subcutaneous infusion”. The **comment carries the indication**: “for pain”, “for nausea”, “for agitation”.",
+"The chart has no boxes for the diluent, the volume, the start time or a breakthrough dose. If the task asks for them, write them in Comments.",
+"The school’s example shows three palliative drugs; the layout is the lesson, not the doses.",
+"**Breakthrough** analgesia is a PRN of **one-tenth to one-sixth of the 24-hour dose** of the regular opioid.",
+"**Oral morphine to subcutaneous morphine: divide by 2.**"
+]
+},
+{
+"title": "Errors named by the faculty",
+"items": [
+"**Safety-critical** errors cost a lot of marks (the school’s example: prescribing a drug contraindicated in the third trimester because the patient asked for it, even with everything else on the line correct). **Minor** errors on their own do not downgrade you or cost many marks (the school’s example: no course length on an antibiotic).",
+"Allergy box blank, or no reaction written. A medicine still running beside a combination that already contains it (co-codamol plus paracetamol). The same analgesic written as regular and as PRN.",
+"No course length on an antibiotic. For an IV antibiotic, write the indication and a review at 48 hours with a view to an oral step-down; follow the paper if it says otherwise. No maximum frequency on a PRN.",
+"Times not circled, or circled at an hour that makes no sense (2 am for four times a day). Unsigned, or the stop unsigned. Illegible names (use capitals). Copying the previous fluid bag.",
+"Gentamicin and vancomycin: the protocol is supplied, with dosing weight and level timing, so use it and do not memorise levels."
+]
+},
+{
+"title": "Fluids, as categories",
+"items": [
+"Resuscitation, replacement of losses, and routine maintenance. A different situation gets a different bag.",
+"Each line names the fluid, the concentration, the volume, any additive (potassium chloride with its mmol), the rate or time, and the route. Use a pre-made bag; do not manipulate one.",
+"Review the patient and decide what is next: copying the previous bag is usually wrong."
 ]
 }
 ],
 "tips": [
-"Check allergies before anything else — a prescription for an allergen is a critical error.",
-"Write “units” and “micrograms” in full.",
-"Laxative with every regular opioid."
+"Write “units” and “micrograms” in full, drug names in capitals, and sign, print and date every line.",
+"The paper supplies a leaflet or guideline with BNF extracts, some of it irrelevant: find the part that applies.",
+"Where this comes from: the school’s prescribing guidance, its formative chart and model answers, and a pharmacist’s revision session. The 28-day validity is the legal rule; check the BNF if the paper words it differently."
 ]
 },
 "lifestyle": {
@@ -5913,63 +6053,52 @@
 ]
 },
 "cse-child-dev": {
-"summary": "From a developmental assessment, record what the child was **observed** doing and what was **reported**, domain by domain, with the age each milestone fits, then give a developmental age per domain and overall.",
+"summary": "This page is the **write-up**. The ages live on the milestones page: look the age up, write it beside the skill, and do not rely on a one-age table. The child can be any age, and the question may not tell you the chronological age, so the answer is an **impression of developmental age** with reasons.",
 "sections": [
 {
-"title": "Open with the context",
+"title": "Context, in a line or two",
 "items": [
-"Who assessed, who was present, birth history (term, delivery, weight, any SCBU), general health, how the child engaged"
+"Who assessed, who was present (parent, sibling), birth (gestation in weeks and days, delivery, weight, any neonatal unit), general health, and how the child engaged and behaved. Correct the age if premature and say that you did."
 ]
 },
 {
-"title": "Four domains, each the same way",
+"title": "Four domains, the same shape every time",
 "items": [
-"**Gross motor**, **fine motor and vision**, **hearing, speech and language**, **social and self-care**",
-"Under each: **observed** (with the age), **reported** (with the age), and **not yet observed or reported** (the next milestone, with its age)",
-"“Domain assessment: 9–12 months”"
+"**Gross motor. Vision and fine motor. Hearing, speech and language. Social and self-care** (feeding, nappies and toilet training, dressing, play). Other sensible names are accepted; use clear headings.",
+"Aim for **three or four observations** under each domain, each with the age that skill fits.",
+"**Seen:** what you watched the child do. **Reported:** what the parent said, marked as reported. Parent claims count, but label them.",
+"**Not seen or reported:** the next skill in that domain and its age. This sets the ceiling, so name it.",
+"Vision is easy marks: no squint, no glasses (and ask older children about contacts). Hearing: newborn screen passed, responds to name, any concerns.",
+"Quote a word or a phrase the child or the parent actually said."
 ]
 },
 {
-"title": "Close",
+"title": "The age you commit to",
 "items": [
-"Overall developmental age and whether it matches the chronological age (corrected if premature)",
-"Any concern: a limit age missed, or a domain lagging"
+"A **range** for each domain (for example 9 to 12 months), then an **overall developmental age** with the justification. Domains can differ: say which lags and which leads.",
+"If a chronological age was given, say whether the development fits it. If not, do not guess one.",
+"Observe first, age after. During the clip write what the child does and what is said; do not age as you go.",
+"Note what you see, including a skill below your final age if it helps (a domain that lags), but do not recite every earlier milestone. Report the upper limit of what the child can do and what they could not.",
+"Learn a domain as a sequence so a skill has somewhere to sit: head control, sitting, crawling, standing, cruising, walking; and in fine motor, bricks as 2 at 15 months, 3 at 18 months, 6 at 2 years, 9 at 3 years. The age beside each skill still comes from the milestones page."
+]
+},
+{
+"title": "Red flags and what to do with them",
+"items": [
+"**Reported hand preference before about 12 months** is a prompt to assess for cerebral palsy. Note it, comment on it, and do not call it normal.",
+"Other prompts to assess for cerebral palsy: not sitting by about 8 months, not walking by 18 months.",
+"**A boy not walking by 18 months:** check creatine kinase (Duchenne muscular dystrophy).",
+"**Speech delay:** check hearing first. The commonest cause of hearing loss and of speech delay is conductive (glue ear), especially in Down syndrome.",
+"**By one year**, one real word that is not “mama”, “dada” or “baba”; by two, two words together that the child puts together (not a learned phrase).",
+"End with the plan if there is a concern: hearing and vision checks, referral, review."
 ]
 }
 ],
-"pairs": {
-"title": "Anchors around a year",
-"rows": [
-[
-"Sits unsupported",
-"~7 months"
-],
-[
-"Transfers hand to hand",
-"~6 months"
-],
-[
-"Pincer grip, object permanence, responds to name, “dada” babble",
-"~9 months"
-],
-[
-"Stands holding on, cruises",
-"~9–10 months"
-],
-[
-"Walks alone, first words, drinks from a beaker",
-"~12–13 months"
-],
-[
-"Hand preference before 12 months",
-"A red flag (possible hemiplegia)"
-]
-]
-},
 "tips": [
-"Split observed from reported — the model answer does, every domain.",
-"Give the age next to every milestone.",
-"Write the “not yet” line: it is what places the upper bound."
+"The headings, the gap you leave under each, and an overall age with working all earn marks; a brief answer that names an age and nothing else does not.",
+"Cross through your rough notes; they are not marked.",
+"Do not copy a domain age from a formative child. The age comes from the skills in front of you.",
+"Where this comes from: the school’s formative model (four domains with seen, reported and not-seen lines, a domain age, an overall age) and a paediatric consultant’s teaching. Bullets and short notes were acceptable on the formative; confirm on the day."
 ]
 },
 "bowel-hx": {
@@ -6597,26 +6726,71 @@
 ]
 },
 "cse-referral": {
-"summary": "A letter from what you watched or read that tells the receiving team, in the first lines, **who the patient is, what you're asking, and how urgently** — then only the information they need.",
+"summary": "The first lines are **who this is, what you want, how soon, and which specialty**. Name the specialty by its real name. If cancer is a possibility, say cancer and name the pathway. The source may be a video, or notes. The letter is the same.",
 "sections": [
+{
+"title": "The two-problem trap",
+"items": [
+"A patient can bring two problems. One decides the destination and urgency (a sick patient needing admission today), and the other is slow (a possible cancer). Refer for the one that decides, then give the second its own paragraph (“Of additional concern…”), and say a separate referral will follow.",
+"The task usually asks for the receiving team and the urgency. Name one team, not “acute medicine or the emergency department”.",
+"Pick the right team (gastroenterology or colorectal surgery, the orthopaedic team for a prosthesis problem). A letter to the wrong team loses the mark."
+]
+},
 {
 "title": "Layout",
 "items": [
-"Your details and the recipient's (department, consultant), date",
-"Patient name, DOB, NHS number, address",
-"**Reason for referral** and the **urgency** (e.g. suspected cancer pathway) in the opening sentence",
-"HPC — the relevant positives and negatives",
-"Examination and investigation results",
-"PMH, drugs, **allergies**, social situation that affects care",
-"What you have already done or started, and your **specific question**",
-"Signature, name, role, contact"
+"Date and time, your role and contact, an **urgency banner** if urgent, the addressee, “Dear Colleague”, and a header block: patient name, date of birth, NHS or hospital number, address.",
+"A **problem line** (“Suspected pancreatic cancer”, “Community-acquired pneumonia, CURB-65 score 3”).",
+"An opening paragraph: the ask, who, what and why. “I would be grateful if you could review this patient regarding…”. Put the urgency next to the finding that makes it urgent.",
+"**The story**, in short paragraphs in the order it happened, with the history that supports the request: the relevant positives and negatives. A normal result stays in when it changes the diagnosis.",
+"**Examination** with observations (a short numeric list is fine) and **investigations as trends** with their units: the abnormal values and what they mean, not every result.",
+"**Past history, current medication with its status** (stopped, held, started), **allergies** and **social history**.",
+"**What you have already started**, so the receiver does not repeat it.",
+"**Information given** to the patient and family, and capacity or advance wishes where they matter (for example a DNAR but wanting all other treatment).",
+"**Close** with a summary of three lines, the specific request (assessment, an investigation, a procedure, transfer), your contact, and that you will also phone if it is urgent."
+]
+},
+{
+"title": "What the letter must show",
+"items": [
+"The receiving clinician must be able to answer: why am I receiving this, what evidence supports it, and what am I being asked to do.",
+"**Commit** to a leading diagnosis and say what you expect them to do, and why (“I am concerned about an infected prosthesis and would appreciate consideration for a washout”).",
+"Interpret: connect scattered clues across the notes (a falling haemoglobin, a rising platelet count, weight loss, a new rhythm). An earlier benign label does not mean you must keep it.",
+"Allergies that change what they are likely to give are worth stating as an antibiotic problem, and a question to microbiology.",
+"One **psychosocial fact** that changes their plan: what the patient has been told, a dependant at home, a needle phobia, a driving job, a fear that changes consent, an advance decision about blood products.",
+"Use only facts in the notes. If allergy status is not given, write “no known allergies recorded; to confirm”. Do not invent a result.",
+"Select, do not copy. Short paragraphs, clinical terms, no big block, no unnecessary abbreviation."
 ]
 }
 ],
+"pairs": {
+"title": "What the school’s grid rewards (five domains, equal weight)",
+"rows": [
+[
+"Problem and reason for referral",
+"The right team, the urgency, and what you expect them to do, including likely treatment"
+],
+[
+"Assimilating and communicating",
+"Legible, structured, succinct; explicit about why and what is expected; patient and family understanding and wishes"
+],
+[
+"Understanding and interpretation",
+"What the findings mean: the diagnosis, severity, what the new problems are caused by"
+],
+[
+"Investigations and progress",
+"The key results as trends, the change in rhythm or function, the cause of the new problem"
+],
+[
+"Other relevant history",
+"Past history, drugs, allergy, usual function; an allergy raised as a problem for the antibiotic you expect"
+]
+]
+},
 "tips": [
-"If the reader only reads the first two lines, they should know what you want.",
-"Select: a referral is not a full history.",
-"Normal values are provided — flag the abnormal ones."
+"A list of maybes with no leading diagnosis fails. So does writing the whole history, talking around the specialty, and annotating up the margin.",
+"Where this comes from: the school’s written-paper grid and model letters (discontinued as a paper, but still the best picture of what is rewarded) and a mock station. Both are format practice, not this year’s data."
 ]
 },
 "contraception": {
@@ -7278,50 +7452,72 @@
 ]
 },
 "cse-mse": {
-"summary": "Watch a psychiatric or GP consultation and **document the MSE, justifying each finding** from what you saw. Marked separately for written communication (headings, flow, succinctness), observations, and **interpretation** — a formulation of the likely diagnosis.",
+"summary": "Watch a consultation and **write the MSE**. Each line is a claim plus the evidence for it. It is marked on three things: **written communication** (headed, legible, succinct, not a transcript), the **observations** under each heading, and your **interpretation**. The spoken OSCE version, with a suicide-risk assessment, is a different page.",
 "sections": [
 {
-"title": "Headings, in order",
+"title": "Headings, with a gap under each",
 "items": [
-"**Appearance and behaviour** — age, dress, self-care, eye contact, psychomotor (e.g. fidgeting with a ring), startle",
-"**Speech** — rate, rhythm, tone, volume, quantity (pressured but interruptible?)",
-"**Mood** (subjective, in their words: “worried”) and **affect** (objective: anxious, reactive, euthymic, flat)",
-"**Thought** — form (racing, prolixity vs flight of ideas, loosening) and content (worries, overvalued ideas vs delusions, obsessions, **suicidal thoughts and protective factors**)",
-"**Perception** — hallucinations (modality) vs illusions",
-"**Cognition** — orientation to time, place, person; attention",
-"**Insight** — do they recognise their worries as excessive?"
+"**Appearance.** Age as they appear, dress and whether it suits the setting and weather, grooming and self-care. Build a picture of the person.",
+"**Behaviour.** Engagement and rapport, eye contact, posture, activity (agitated, restless, slowed, still), fidgeting, tics, responding to unseen stimuli, a startle. Rude or interrupting behaviour sits here, not under speech. Put each observation once.",
+"**Speech.** Rate, rhythm, volume, tone, quantity (poverty, normal, increased), fluency, and whether you could interrupt. Pressured speech needs the observation beside the word.",
+"**Mood**, quoted in their own words. **Affect**, in yours: reactive, blunted or flat, its range, and whether it matches the mood. Mood is subjective; affect is what you see.",
+"**Thought form** (how the thoughts run: flight of ideas, tangential, circumstantial, loosening of associations, blocking), then **thought content** (worries, overvalued ideas, delusions with their type, obsessions, guilt, hopelessness). Grandiose content sits under thought content. An overvalued idea is held firmly but not with delusional intensity.",
+"**Perception.** A hallucination with its modality, an illusion, or “no hallucinations noted”. An illusion is a misperception of a real stimulus; a hallucination has none.",
+"**Cognition.** Orientation, attention, memory, and only what was actually tested or visibly shown (for example a date given in passing). If nothing was tested, write “not formally assessed” and record orientation if it was evident. Never write “cognitively intact” when it was not assessed.",
+"**Insight.** Do they see the experience as an illness, and will they accept help? Justify it with something they said.",
+"**Risk**, as its own heading: to self (thoughts, self-harm, attempts, intent, plan, means, protective factors), to others, and from others (exploitation, abuse, vulnerability). Qualify what you record (“passive thoughts, no plan, no previous attempts”). If it was not asked, write “not asked”.",
+"**Formulation**, last and separate: the likely diagnosis or pattern, the two or three findings that carry it, what is notably absent (for example no evidence of psychosis), the risk, and what you would do next. Add a differential if the question asks for one."
 ]
 },
 {
-"title": "Justify and interpret",
+"title": "Evidence in brackets",
 "items": [
-"Each finding with its evidence: “pressured speech — she spoke rapidly and was hard to interrupt”",
-"Use the terms precisely: an illusion is a misperception of something real; an overvalued idea isn't held with delusional intensity",
-"End with a **formulation**: the most likely diagnosis and why, and risk"
+"Where the question says “justifying your answers”, put the evidence in brackets after the claim: “anxious affect (fidgeting with a ring, startled at the noise)”.",
+"Describe what you see first, then put it in psychiatric vocabulary. A label with no observation (“unkempt”) scores less than the observation. Do not use a word you are unsure of, and do not go beyond what the clip showed.",
+"Write the relevant negatives: no thought disorder, no hallucinations, no delusions (by type), no suicidal thoughts.",
+"Past tense, third person."
+]
+},
+{
+"title": "Typical findings by pattern",
+"items": [
+"**Depression.** Poor grooming, slowed and quiet speech, low mood, restricted and less reactive affect, guilt and hopelessness, insight usually good, risk of self-harm and self-neglect.",
+"**Mania.** Bright or flamboyant dress, overactive and disinhibited, rapid loud pressured speech, elevated or irritable mood, expansive labile affect, flight of ideas, grandiose content, poor insight, risk from impulsivity (spending, sexual risk, driving, no sleep).",
+"**Psychosis.** Guarded, suspicious, may respond to unseen stimuli, blunted or incongruent affect, persecutory or referential delusions, auditory hallucinations, poor insight, risk from self-neglect and vulnerability.",
+"**Anxiety.** Tense, restless, tremulous, hypervigilant, a startle response; worried mood; anxious but reactive affect; catastrophic thoughts; illusions can occur under anxiety; insight good.",
+"**Delirium.** Fluctuating attention and consciousness, disorientation, visual hallucinations; **dementia** is progressive memory and other-domain loss with increasing self-neglect."
+]
+},
+{
+"title": "What the task asked for",
+"items": [
+"If the question says MSE, stay inside the headings: a detail that belongs only in a history, and has no heading, stays out.",
+"If the question says document the consultation, write the history as well.",
+"If it asks for differentials or a summary, give them: most likely pattern and why, others to consider, the risk."
 ]
 }
 ],
 "pairs": {
-"title": "What separates the grades (from the commentary)",
+"title": "What separates the grades",
 "rows": [
 [
 "Poor",
-"No headings, missing important observations, no interpretation, or a “blunderbuss” verbatim record"
+"No headings, missing important observations, no interpretation, or a verbatim record"
 ],
 [
 "Good",
-"Headings with the important observations under each, logical flow, succinct"
+"Headings, the important observations under each, logical flow, succinct"
 ],
 [
 "Excellent",
-"All of that, plus the specific details (“icing on the cake”) and a reasoned formulation"
+"All of that, plus the specific details and a reasoned formulation. One clever detail without the important set is not excellence. Missing one important item is not an automatic fail."
 ]
 ]
 },
 "tips": [
-"Write headings first, before the video starts, and fill them as you watch.",
-"It is not a transcript: summarise and interpret.",
-"Always document risk, even when it is low (“denied suicidal thoughts; husband a protective factor”)."
+"The important set first (a sensible comment on every heading), then the desirable details (a named term, a quoted word), then the extras (the negative that excludes something).",
+"Geeky Medics gives a shape for the headings; the marking is the three-part grid above.",
+"Where this comes from: the school’s formative commentary for the grid, and peer teaching for the headings and the matrix. The clips themselves are not in the pack."
 ]
 },
 "mi-interview": {
@@ -7895,44 +8091,98 @@
 ]
 },
 "cse-rx-chart": {
-"summary": "Write a safe, legal, unambiguous prescription — an inpatient drug chart from a guideline and BNF excerpts, or discharge medicines (a TTO) — as an FY1 would. 20 minutes, BNF allowed.",
+"summary": "The usual written practical: complete one of three charts the school says to learn. This page is the Southampton paper chart, not the PSA screen. You are marked on **safe and correct prescribing** and on **accurate completion of every box**. Doses come from the BNF or the guidance in the pack; the fixed rules here are proportions and legal requirements, not doses.",
 "sections": [
 {
-"title": "Before writing",
+"title": "Decisions before any drug name",
 "items": [
-"Patient details on every sheet: name, DOB, hospital number, address, ward",
-"**Allergies** (and the reaction) first — then weight and renal/hepatic function",
-"Read the guideline or the notes for what to continue, stop or change, and why"
+"Review what is already prescribed: is it still indicated? A drug another doctor wrote is not automatically right.",
+"Allergy and the reaction (class effects matter: a penicillin allergy removes amoxicillin and co-amoxiclav). Contraindications. Interactions, including smoking, and what you will change. Pregnancy and other groups: in a pregnancy stem, read the BNF pregnancy line first.",
+"A patient’s own request can be wrong. If the drug is contraindicated, do not prescribe it, and say why on the rationale page.",
+"Route. Which medicines to hold and which to switch when nil by mouth.",
+"Monitoring, and what you will tell the patient. The prescriber is legally responsible for the line.",
+"A chart is incomplete without what is still needed: regular medicines, VTE prophylaxis, analgesia, a laxative beside a regular opioid, an anti-emetic when one is needed.",
+"When the paper supplies a guideline, follow it, even where you know a newer one: you are marked on the pack."
 ]
 },
 {
-"title": "Every prescription",
+"title": "The inpatient chart (“Drug Prescription & Administration Chart”)",
 "items": [
-"**Generic** name, dose, route, frequency, start date; duration for antibiotics and short courses",
-"No abbreviations for units or micrograms; legible; signed, dated, bleep",
-"PRN: the indication, the dose, the minimum interval and the **maximum in 24 hours**",
-"Don't forget: VTE prophylaxis, regular medicines, analgesia, laxatives with opioids, anti-emetics"
+"**Front sheet.** Hospital, ward, gender, consultant, date chart written, chart number (“1 of 1”), weight in kg and height **in metres**; the patient details or addressograph (name, address, hospital number, date of birth). If the stem gives an NHS number and no hospital number, put each in the box the stem names.",
+"**Drug allergies.** The drug and the reaction, or “None Known”, or “Unobtainable”; signed and dated.",
+"**Once-only and stat doses.** Date, drug, dose, route, time, prescriber’s signature.",
+"**As required page.** Drug (approved name), dose, route, start date, **maximum frequency or dose**, signature, bleep, print name, and the indication in additional information.",
+"**Regular page.** Drug, dose, additional information (including the course length), route, signature, print name and designation, date, bleep. The administration times are pre-printed as 09.00, 13.00, 17.00 and 21.00: **circle the ones you want**. Four times a day is all four; twice a day is usually 09.00 and 21.00.",
+"The chart’s own rules: print clearly with approved names; avoid abbreviations; no trailing zero and always a leading zero (0.5 mg, never 5.0 mg); 24-hour clock; specify course length; specify route (IV, SC, IM, NG and NJ are acceptable; epidural and intrathecal in full); write “units” and “micrograms” in full; cross off and rewrite an alteration; cross off, sign and date a stopped drug; “X” for an omitted dose; cross-refer to the anticoagulant or diabetic chart.",
+"**Ending a course:** give the course length in additional information, or cross off the remaining administration boxes from the day after the last date. Stop a drug by crossing it off, then signing and dating it.",
+"Use the name, bleep number and dates the stem gives you. Do not sign your own name. Copy data exactly: a wrong bleep or date is visible."
 ]
 },
 {
-"title": "Controlled drugs (TTO)",
+"title": "The rationale page",
 "items": [
-"Drug, **form**, **strength**, dose, and the **total quantity in words and figures** (“56 (fifty-six) 30 mg capsules”)",
-"Patient name and address; prescriber signature and date; valid for 28 days"
+"Where the paper asks for it, list each change you made in its own box, then write a rationale of one or two sentences (bullet points are acceptable). The boxes number five, and spares are fine.",
+"Include what you chose not to prescribe: “Ibuprofen not prescribed despite the patient’s request: avoid in the third trimester.”",
+"The strongest rationale names the reason the other options were removed (for example allergy removed one, pregnancy removed another)."
 ]
 },
 {
-"title": "Syringe driver (CSCI over 24 h)",
+"title": "The TTO (“Medicines on Discharge”)",
 "items": [
-"Each drug, its dose over 24 hours, the diluent (usually water for injection) and the volume; the start time",
-"Breakthrough doses prescribed separately as PRN (often about a sixth of the 24-hour opioid dose)"
+"**Header.** Hospital, ward, date to be discharged (am or pm), hospital transport tick, child-resistant closure, collection from pharmacy, discharged to; hospital number, surname, forenames, address, date of birth.",
+"**Table.** Medicine with strength and form, approved name in **block capitals**; dose; frequency; number of days; quantity. Press hard with a ball-point pen. The quantity column is pharmacy’s, but fill it for controlled drugs (words and figures) and liquids (volume).",
+"**Footer.** Signature, bleep number, date.",
+"Only what is still needed at home: stop a drug that has finished or is no longer indicated (an antibiotic course, a PRN for an acute problem, VTE prophylaxis, IV fluids), continue what is still wanted, and say if a dose or form has changed. The form has no indication column: put “when required” in the frequency.",
+"The stem states the hospital policy for the supply (for example 28 days): quantity is dose × frequency × days, in dispensable amounts.",
+"A PRN needs its maximum frequency. A regular strong opioid should come with a breakthrough opioid, a laxative and an anti-emetic if one was needed. Check the analgesic ladder: a regular strong opioid does not replace paracetamol, and paracetamol is reduced for a weight under 50 kg.",
+"A reducing course (a steroid taper) is written as a dated schedule, not “taper over eight weeks”. A drug that will be started later (for example when the steroid reaches a stated dose) is stated, with the monitoring and the blood tests needed first.",
+"Keep the identifiers the same as the chart. A transcription error costs marks."
+]
+},
+{
+"title": "A controlled drug (Schedule 2 or 3)",
+"items": [
+"The prescription needs: signature, date, indelible ink, the prescriber’s details, the dose, the form and strength, the **total quantity in words and figures**, and the patient’s name and address.",
+"The words and figures are for the **total quantity**, not the dose. The dose is written in figures and must be unambiguous (“10 mg up to four-hourly when required”, not “10 mg when required”).",
+"A Schedule 2 or 3 prescription is **valid for 28 days** from its date. The hospital’s supply policy (often 28 days, or two weeks) is a separate thing: follow the one in the stem.",
+"Example of the layout: morphine modified-release 30 mg capsules twice a day for 28 days: “Please supply a total of 56 (fifty six) 30 mg capsules”.",
+"Oral morphine solution at 10 mg in 5 mL is not subject to these requirements; give its volume."
+]
+},
+{
+"title": "The 24-hour syringe driver chart",
+"items": [
+"**Boxes.** Allergies. Patient name, date of birth, address, NHS number, ward. Then a table with columns: **Date, Drug, Dose, Frequency or duration of infusion, Route, Prescriber’s signature, Comments**.",
+"Each drug is its own row. The dose is the **total over 24 hours**, not per hour. The frequency is “over 24 hours”. The route is “subcutaneous infusion”. The **comment carries the indication**: “for pain”, “for nausea”, “for agitation”.",
+"The chart has no boxes for the diluent, the volume, the start time or a breakthrough dose. If the task asks for them, write them in Comments.",
+"The school’s example shows three palliative drugs; the layout is the lesson, not the doses.",
+"**Breakthrough** analgesia is a PRN of **one-tenth to one-sixth of the 24-hour dose** of the regular opioid.",
+"**Oral morphine to subcutaneous morphine: divide by 2.**"
+]
+},
+{
+"title": "Errors named by the faculty",
+"items": [
+"**Safety-critical** errors cost a lot of marks (the school’s example: prescribing a drug contraindicated in the third trimester because the patient asked for it, even with everything else on the line correct). **Minor** errors on their own do not downgrade you or cost many marks (the school’s example: no course length on an antibiotic).",
+"Allergy box blank, or no reaction written. A medicine still running beside a combination that already contains it (co-codamol plus paracetamol). The same analgesic written as regular and as PRN.",
+"No course length on an antibiotic. For an IV antibiotic, write the indication and a review at 48 hours with a view to an oral step-down; follow the paper if it says otherwise. No maximum frequency on a PRN.",
+"Times not circled, or circled at an hour that makes no sense (2 am for four times a day). Unsigned, or the stop unsigned. Illegible names (use capitals). Copying the previous fluid bag.",
+"Gentamicin and vancomycin: the protocol is supplied, with dosing weight and level timing, so use it and do not memorise levels."
+]
+},
+{
+"title": "Fluids, as categories",
+"items": [
+"Resuscitation, replacement of losses, and routine maintenance. A different situation gets a different bag.",
+"Each line names the fluid, the concentration, the volume, any additive (potassium chloride with its mmol), the rate or time, and the route. Use a pre-made bag; do not manipulate one.",
+"Review the patient and decide what is next: copying the previous bag is usually wrong."
 ]
 }
 ],
 "tips": [
-"Check allergies before anything else — a prescription for an allergen is a critical error.",
-"Write “units” and “micrograms” in full.",
-"Laxative with every regular opioid."
+"Write “units” and “micrograms” in full, drug names in capitals, and sign, print and date every line.",
+"The paper supplies a leaflet or guideline with BNF extracts, some of it irrelevant: find the part that applies.",
+"Where this comes from: the school’s prescribing guidance, its formative chart and model answers, and a pharmacist’s revision session. The 28-day validity is the legal rule; check the BNF if the paper words it differently."
 ]
 },
 "drug-hx": {
@@ -8525,37 +8775,60 @@
 ]
 },
 "cse-handover": {
-"summary": "Record every job from a handover, put them in order, and **justify the order**. The examiner marks the jobs captured, the prioritisation and its justification, and the clarity of what you wrote. A different order can still be excellent if your reasons are sound.",
+"summary": "A numbered job list, not a telephone SBAR. Record every job, rank them, and **justify each rank in a sentence**. A different safe order still scores, because the marks sit on the reasoning. A pass is a sensible order, no harm, and a justification.",
 "sections": [
 {
-"title": "While you watch",
+"title": "Marked on four things, each separately",
 "items": [
-"One line per patient: **name, DOB or hospital number, ward/bed, the job, why**",
-"Capture the details you would need to act: results to chase, drugs, timings, who is waiting"
+"**Completeness of data collection.** Every patient and job recorded, identifiers correct, the relevant detail kept. A missing patient or a wrong identifier costs here.",
+"**Prioritising and justifying.** An order that fits clinical risk, with a clear reason for each rank.",
+"**Safe practice.** Nothing in the plan that would cause harm; a sick patient is never left behind paperwork.",
+"**Working appropriately and knowing your limits.** Sharing the work with the staff the question names, and saying when you would escalate. The top band includes “thinking outside the obvious”, such as using other staff.",
+"The bands are unacceptable, borderline, good and excellent; each includes the one below it."
 ]
 },
 {
-"title": "Prioritise",
+"title": "What each neat entry carries",
 "items": [
-"Sick before routine: **A, B, C** problems first (new breathlessness: think PE, ACS, pneumonia; new confusion: sepsis, metabolic, stroke)",
-"Time-critical jobs others are waiting on can come first if quick (a cannula a CT scan is waiting for)",
-"Routine jobs that cause no harm if done in two to four hours: NG tube, fluids, chasing bloods",
-"Conversations with relatives: important, rarely urgent — can it be delegated, or a time agreed?"
+"**Identifiers.** At least two of: name or initials, date of birth or age, hospital number, ward or bed. The hospital number is the most useful if given. Do not calculate an age from a date of birth. Where two patients share a first name, surname or ward, the date of birth separates them. If a detail was not given, leave it out; never make one up.",
+"**The problem in one line**, with the detail that matters: the observation or number quoted, how long, and what has been done.",
+"**What you still need to find out.** A missing baseline, or a patient nobody has seen, is worth saying.",
+"**Priority and why.** Harm if the job waits, and who is blocked until you act. Being on that ward is not a reason.",
+"**What you will do**, including what you start on the way for a sick patient: ask for an ECG, glucose, repeat observations and bloods; call for help; name the differential.",
+"**Who else can help.** Delegation scores when the line names the person; escalation scores when it says what would make you call your senior. Delegating two jobs is plenty: keep the sickest for yourself and do not delegate chasing results. If you delegate a quick job, still say where it sits on your list."
 ]
 },
 {
-"title": "For each job, say",
+"title": "How to rank, without a case",
 "items": [
-"Why it sits where it does",
-"What you would do (assess, investigate, escalate) and whether someone else could do it",
-"When you would escalate to your senior"
+"For every job ask: what happens if this waits an hour, and who is the best person and time to do it? Clinical risk, time sensitivity and the consequence of delay set the order. Not order of arrival, not the loudest request, and a nurse’s request is not first for that reason alone.",
+"A newly deteriorating patient is first: a new or rising oxygen need, hypotension, tachycardia, reduced consciousness, new neurology, bleeding, rapidly worsening observations, or a nurse who is worried. Give the differential and what you start. A NEWS2 of 7 or more needs an emergency response, so name the immediate senior or outreach call rather than only delegating.",
+"An intervention that prevents harm outranks a conversation. A conversation outranks pure paperwork when a team is waiting on it next morning, and the line should say you have handed it on.",
+"An infusion already running that must not stop (insulin, an inotrope, heparin) outranks a routine bag for overnight. A cannula is high when a time-critical action is waiting on it (a CT with radiology waiting) and routine when the next dose is hours away. An NG tube for bolus feeds in a stable patient who has just been fed can wait. A drug due at a stated time (a midnight antibiotic) ranks by that time.",
+"New confusion can be a very unwell patient, so give a differential (infection, metabolic, stroke, low glucose), but it usually ranks below an airway, breathing or circulation problem.",
+"Relatives: anger is not harm. A demand for an update ranks low; hand it to the team who know the family, or phone later, and check the patient has agreed to information being shared. Do not give a result the patient has not been told.",
+"Consent for a major operation is not an FY1 task: the operating team consents. Rank it low, but say you will contact the surgical team and hand it to the night team to chase.",
+"Certification of a death and freeing a side room are professional tasks. They sit below any airway, breathing or circulation problem, but are not automatically last: a side room may be needed and certificates are collected in the morning.",
+"A plan owned by a specialist team (an eating-disorder meal plan) is not changed overnight: read it, explain it, and hand the question to that team in the morning. Next-morning bloods and chasing results are low.",
+"On a real shift you often group jobs by ward. In this task, rank by priority, not by where you are standing.",
+"Do not keep swapping two close ranks. Place the first three, then the last, then the second last, then fill the middle.",
+"If the paper gives new information partway through, re-rank and say why.",
+"The same test as bands: immediate safety, time-critical treatment or review, an investigation that changes a decision now, important same-day work, routine work, and what can safely wait."
+]
+},
+{
+"title": "The shape of the page",
+"items": [
+"While listening, one rough line per patient: identifiers, the job, the time constraint, the number quoted. Do not rank as you go.",
+"After the clip, number a neat list with a gap under each entry. Rule one diagonal line through the rough notes.",
+"Use the clinicians the paper names (nurse, registrar, FY2, core trainee, pharmacist, radiographer)."
 ]
 }
 ],
 "tips": [
-"The justification is where the marks are: one clear reason per job.",
-"Number the list; don't bury the order in prose.",
-"Say what you would delegate and to whom."
+"A list is often about seven to ten jobs, and the school expects you to record them all.",
+"The telephone SBAR station is a different skill. Do not use it as the frame of this page.",
+"Where this comes from: the school’s four-domain grid and model answer. The job count, “delegate two at most” and the ranking method are teaching advice, not a rubric."
 ]
 },
 "uncertainty": {
@@ -8875,7 +9148,7 @@
 ]
 },
 "tips": [
-"The CSE child-development paper (Izzy) tests exactly this — practise it.",
+"The CSE child-development task is the write-up of a video. The ages live on this page.",
 "Limit ages: Lissauer and Clayden, Illustrated Textbook of Paediatrics, cross-checked with the Children’s Health Queensland Red Flags guide; motor referral for cerebral palsy: NICE NG62. Correct for prematurity until 2 years (NICE NG72)."
 ]
 },
@@ -9037,27 +9310,44 @@
 ]
 },
 "cse-gp-notes": {
-"summary": "Document a GP consultation as a structured problem-based entry — and answer the short questions that follow (e.g. safe antihistamines in pregnancy, a differential).",
+"summary": "Three products: a **structured note**, a **differential**, and a **plan with a reason for each step**. You are not told the diagnosis: decide what you think is going on and what should happen next. The reason scores even when the diagnosis is uncertain. The mock video is the MSC VPC playlist, video 16; it is not a file on this machine.",
 "sections": [
 {
-"title": "Structure",
+"title": "Headings",
 "items": [
-"Header: consultation type (face to face, phone), patient, DOB, date, doctor",
-"**Problem** (one line) → **HPC** (pertinent positives and negatives) → **PMH** → **DH** (and any changes made, with why) → **allergies** → **SH** → **examination** → **impression** → **plan** (including safety-netting and follow-up)"
+"A header: patient name and date of birth, your role and the date.",
+"**Problem** in a line, then **presenting complaint and timeline**.",
+"**History of the complaint**: onset, character, severity, pattern, what makes it better or worse, what has been tried, and the positives and negatives that change the differential. A negative is worth writing when it rules out the dangerous alternative.",
+"A short **systems screen** of what matters, not every system.",
+"**ICE** (ideas, concerns, expectations), then **past history, family history, drugs (with doses and any recent change), allergies**, and **social history**. Write “allergies: none known” even when there are none; do not leave it out.",
+"**Examination**, if one was done, as findings, with any urine dip or observation.",
+"**Impression** as a list: the working diagnosis and the ones you are keeping open. Commit; a list of maybes scores less.",
+"**Plan**, numbered. An empty heading is allowed, and an extra heading is allowed when the content does not fit."
 ]
 },
 {
-"title": "Content that scores",
+"title": "The plan, which is the half that distinguishes a pass",
 "items": [
-"Relevant negatives (no bleeding, no urinary symptoms)",
-"Medicine changes made in the consultation (e.g. stopping fexofenadine in pregnancy, offering a better-studied antihistamine)",
-"Safety-netting: what would make them come back, and when"
+"“The GP said they would do X” is a transcript.",
+"“I will do X because Y, and I will see them again if Z” is the note. A reasoned test scores, because it would tell you something.",
+"Include a **safety net with named symptoms** (what would make them come back or go to hospital) and a follow-up. Note a change the GP made to a medicine and why.",
+"There is no limit on the number of management items, but each needs a reason. Do not jump to an urgent referral unless you can justify it.",
+"Notice the cue the consultation gives: a drug in the history with a recent dose change, a symptom mentioned late in passing, a patient who asks for tests."
+]
+},
+{
+"title": "Questions that follow the clip",
+"items": [
+"There may be short knowledge questions after the clip, usually about the same system (for example a drug that is safe in pregnancy, or a differential for a variant of the presentation with the features that make each more likely).",
+"Answer them under their own heading, numbered, after the note. Do not weave them into the history. If it says name two, name two, and if it asks for features, give them beside each diagnosis.",
+"Do not write the reasoning for the plan separately unless a line asks for it; if time allows at the end, it does no harm."
 ]
 }
 ],
 "tips": [
-"Answer the extra questions in full sentences, separately from the notes.",
-"A problem-based layout is quicker to write and to mark than prose."
+"Rough notes during the clip; the neat page afterwards. The school’s formative allowed bullet points and short notes; short headed lines work either way, and the unheaded scripts were the ones that failed.",
+"Do not write what was not said. The examiners watch the same clip.",
+"Where this comes from: the school’s formative question and model note for the shape; teaching from the FY2s and a paediatric consultant for the rest. The timing is on your paper."
 ]
 },
 "discharge": {
@@ -9428,25 +9718,71 @@
 ]
 },
 "cse-discharge": {
-"summary": "Tell the GP what happened, what changed, and **what they need to do** — the actions for the GP are the part that keeps the patient safe.",
+"summary": "A story with one action. Some practices only read the first lines, so those lines are the **diagnosis** and a **GP action**, with the action underlined and a day on it.",
 "sections": [
 {
-"title": "Sections",
+"title": "First lines",
 "items": [
-"Patient details; admission and discharge dates; ward; consultant",
-"**Diagnosis** (primary and secondary) and the presenting complaint",
-"Key investigations and results; procedures",
-"Brief clinical course",
-"**Medicines on discharge** — and every **change, with the reason** (started, stopped, dose changed)",
-"Allergies",
-"**Actions for the GP** (e.g. U&E in a week after starting ramipril; review the statin); follow-up arranged",
-"What the patient was told; signature, grade, contact"
+"The diagnosis.",
+"“GP action”, the action, and a timeframe: “check INR in 3 days”, “repeat FBC in one month”. “Please review” does not work. The action may be buried in pages of inpatient notes, so find it."
+]
+},
+{
+"title": "The proforma boxes",
+"items": [
+"Patient details, GP, admission and discharge dates, discharge location, consultant. **Check the pre-printed header against the notes**: a wrong care group is a planted trap.",
+"**Diagnosis**, **co-morbidities**, **details of admission**, **investigations**, **operations or procedures** (write “none” if none), **ongoing management and follow-up**, **medications on discharge**, signature, name, date, time.",
+"The medications table: drug, dose with form, frequency and route, **days given**, and **GP to continue (yes or no)**."
+]
+},
+{
+"title": "The story, not every result",
+"items": [
+"Why they came in. The one or two results that show how unwell they were and that they recovered (peak and discharge values, for example CRP on admission and on discharge). The treatment that changed, including an IV to oral switch. The functional outcome: physiotherapy, occupational therapy, home, home oxygen.",
+"A table of every blood test, or a transcription of the ward round, is the failing pattern."
+]
+},
+{
+"title": "Medicines, which is weighted most",
+"items": [
+"Every medicine started, stopped, changed or **held during the admission**, with the reason. State what stops on discharge (an IV antibiotic, enoxaparin, a PRN) and what continues.",
+"Give one consistent message for a held drug: held because of low blood pressure, GP to review pressure and consider restarting. A medicine listed as continued but described elsewhere as held is a moderate error.",
+"Transcribe drugs and doses exactly. Allergies.",
+"A new drug that needs a blood test is written as the drug, the test, and the day."
+]
+},
+{
+"title": "After the story",
+"items": [
+"What the patient and family were told, and safety-netting advice. The GP may receive the summary late, so say what the patient will do (“to arrange a blood-pressure check with the practice within 2 weeks”).",
+"Who sees them next: district nurse, practice nurse for dressings or stitches, health visitor, hospital follow-up (clinic, repeat imaging), occupational therapy home assessment, or an explicit “none”.",
+"A social snapshot if relevant (what they are aware of, what they have declined, who is at home)."
 ]
 }
 ],
+"pairs": {
+"title": "What the school’s grid rewards",
+"rows": [
+[
+"Legibility and format",
+"Cogent flow, well formatted; not scattergun"
+],
+[
+"Accuracy of data",
+"No inaccuracies; nothing important omitted"
+],
+[
+"Data synthesis",
+"A clear, selective summary with interpretation of the key investigations; a list of results with no interpretation is the bottom band"
+],
+[
+"Ongoing management and follow-up (weighted double)",
+"Correct drugs and doses, drugs held during admission made explicit, monitoring needed, and a plan that works even if the GP sees it late"
+]
+]
+},
 "tips": [
-"Medication changes with reasons: the GP can't ask you later.",
-"Specific GP actions with a timeframe beat “please review”."
+"Where this comes from: the school’s written-paper proforma, marking grid and model summary, plus consultant teaching. The paper is discontinued, but the shape still comes from a video or notes."
 ]
 },
 "swabs": {
@@ -9749,45 +10085,115 @@
 ]
 },
 "cse-referral-2": {
-"summary": "A letter from what you watched or read that tells the receiving team, in the first lines, **who the patient is, what you're asking, and how urgently** — then only the information they need.",
+"summary": "The first lines are **who this is, what you want, how soon, and which specialty**. Name the specialty by its real name. If cancer is a possibility, say cancer and name the pathway. The source may be a video, or notes. The letter is the same.",
 "sections": [
+{
+"title": "The two-problem trap",
+"items": [
+"A patient can bring two problems. One decides the destination and urgency (a sick patient needing admission today), and the other is slow (a possible cancer). Refer for the one that decides, then give the second its own paragraph (“Of additional concern…”), and say a separate referral will follow.",
+"The task usually asks for the receiving team and the urgency. Name one team, not “acute medicine or the emergency department”.",
+"Pick the right team (gastroenterology or colorectal surgery, the orthopaedic team for a prosthesis problem). A letter to the wrong team loses the mark."
+]
+},
 {
 "title": "Layout",
 "items": [
-"Your details and the recipient's (department, consultant), date",
-"Patient name, DOB, NHS number, address",
-"**Reason for referral** and the **urgency** (e.g. suspected cancer pathway) in the opening sentence",
-"HPC — the relevant positives and negatives",
-"Examination and investigation results",
-"PMH, drugs, **allergies**, social situation that affects care",
-"What you have already done or started, and your **specific question**",
-"Signature, name, role, contact"
+"Date and time, your role and contact, an **urgency banner** if urgent, the addressee, “Dear Colleague”, and a header block: patient name, date of birth, NHS or hospital number, address.",
+"A **problem line** (“Suspected pancreatic cancer”, “Community-acquired pneumonia, CURB-65 score 3”).",
+"An opening paragraph: the ask, who, what and why. “I would be grateful if you could review this patient regarding…”. Put the urgency next to the finding that makes it urgent.",
+"**The story**, in short paragraphs in the order it happened, with the history that supports the request: the relevant positives and negatives. A normal result stays in when it changes the diagnosis.",
+"**Examination** with observations (a short numeric list is fine) and **investigations as trends** with their units: the abnormal values and what they mean, not every result.",
+"**Past history, current medication with its status** (stopped, held, started), **allergies** and **social history**.",
+"**What you have already started**, so the receiver does not repeat it.",
+"**Information given** to the patient and family, and capacity or advance wishes where they matter (for example a DNAR but wanting all other treatment).",
+"**Close** with a summary of three lines, the specific request (assessment, an investigation, a procedure, transfer), your contact, and that you will also phone if it is urgent."
+]
+},
+{
+"title": "What the letter must show",
+"items": [
+"The receiving clinician must be able to answer: why am I receiving this, what evidence supports it, and what am I being asked to do.",
+"**Commit** to a leading diagnosis and say what you expect them to do, and why (“I am concerned about an infected prosthesis and would appreciate consideration for a washout”).",
+"Interpret: connect scattered clues across the notes (a falling haemoglobin, a rising platelet count, weight loss, a new rhythm). An earlier benign label does not mean you must keep it.",
+"Allergies that change what they are likely to give are worth stating as an antibiotic problem, and a question to microbiology.",
+"One **psychosocial fact** that changes their plan: what the patient has been told, a dependant at home, a needle phobia, a driving job, a fear that changes consent, an advance decision about blood products.",
+"Use only facts in the notes. If allergy status is not given, write “no known allergies recorded; to confirm”. Do not invent a result.",
+"Select, do not copy. Short paragraphs, clinical terms, no big block, no unnecessary abbreviation."
 ]
 }
 ],
+"pairs": {
+"title": "What the school’s grid rewards (five domains, equal weight)",
+"rows": [
+[
+"Problem and reason for referral",
+"The right team, the urgency, and what you expect them to do, including likely treatment"
+],
+[
+"Assimilating and communicating",
+"Legible, structured, succinct; explicit about why and what is expected; patient and family understanding and wishes"
+],
+[
+"Understanding and interpretation",
+"What the findings mean: the diagnosis, severity, what the new problems are caused by"
+],
+[
+"Investigations and progress",
+"The key results as trends, the change in rhythm or function, the cause of the new problem"
+],
+[
+"Other relevant history",
+"Past history, drugs, allergy, usual function; an allergy raised as a problem for the antibiotic you expect"
+]
+]
+},
 "tips": [
-"If the reader only reads the first two lines, they should know what you want.",
-"Select: a referral is not a full history.",
-"Normal values are provided — flag the abnormal ones."
+"A list of maybes with no leading diagnosis fails. So does writing the whole history, talking around the specialty, and annotating up the margin.",
+"Where this comes from: the school’s written-paper grid and model letters (discontinued as a paper, but still the best picture of what is rewarded) and a mock station. Both are format practice, not this year’s data."
 ]
 },
 "cse-request": {
-"summary": "Fill the request so the radiologist or lab can justify, protocol and prioritise it: the clinical question is the heart of it.",
+"summary": "These are easy marks if you leave time for them. A request is a clinical communication with someone who may not know your patient: if you were not standing there, would the reader understand why you need it? Fill **every** box, and **start while you still have time**. It can be an audio-visual task or a written practical.",
 "sections": [
 {
-"title": "Fields",
+"title": "The boxes, every one",
 "items": [
-"Patient identifiers; location; your name, grade, bleep",
-"The **investigation** and the body part, with urgency",
-"**Clinical details**: the history and findings that justify it",
-"The **question to answer** (“?pulmonary embolism”, “?free air”)",
-"Safety: pregnancy status, renal function and allergy for contrast, metal or implants for MRI, anticoagulation for invasive tests"
+"**Patient:** full name, NHS or hospital number, date of birth, address if asked, ward or location, responsible team or consultant, gender.",
+"**You:** name or the name the stem gives, grade, bleep, date, time, signature. Never your real name.",
+"**Pregnancy** and other tick-boxes: write the answer even when it is not applicable (“N/A: post-menopausal”, “N/A: age 6 months”).",
+"**Special requirements:** interpreter, oxygen, isolation, disability.",
+"**Contrast block:** diabetic on metformin, asthma or contrast allergy, anticoagulation.",
+"**MRI block:** pacemaker, implants, metal. Tick from the notes; do not invent.",
+"**Results to date**, and the **examination required**."
+]
+},
+{
+"title": "The thinking, which is the mark",
+"items": [
+"**Name the test first**: the modality and the body part (CT head, MRI spine, ultrasound of the abdomen, CT pulmonary angiogram). Not “a scan”, and not a pan-scan: you are not in the emergency department asking for a whole-body scan. Write abbreviations out the first time.",
+"**One urgent question for the most urgent scan.** If a pulmonary embolus is the danger, request the CT pulmonary angiogram before a staging CT.",
+"Write the request as a story: who (age and background), what has happened (the problem and its timeline), what you found (observations, examination, results), the concern (working diagnosis and differential), the specific **question**, and **how the answer will change management**. Fit the box: a free-text box takes short prose, a small one takes brief phrases, and either way the reader must see the diagnosis.",
+"**The question, as a question,** and the differential under it. For each alternative, the finding that supports it and the finding that goes against it. A normal result is worth including when it separates the alternatives. Name both a “confirm” and an “exclude something dangerous” purpose where both apply.",
+"**Urgency, in words that triage:** a deteriorating inpatient, within hours; an emergency, now; a suspected cancer as an outpatient, “urgent, two-week-wait cancer”. State the reason, because radiology triages. Name the red flags that justify it.",
+"The relevant positive and negative results: white count and CRP for infection; haemoglobin, calcium, liver tests for cancer."
+]
+},
+{
+"title": "Safety, which changes whether the test can happen",
+"items": [
+"**Contrast and kidneys:** give the eGFR and creatinine against the baseline, and flag AKI. A raised creatinine in a diabetic on **metformin** is the trap: say so, because it changes the contrast decision. An **eGFR below 30, or any AKI**, means discussing IV contrast with radiology first, and metformin is withheld at the scan and for 48 hours afterwards until renal function is rechecked (RCR). An eGFR above 30 is not enough on its own when the creatinine is climbing. Say if there is a contrast allergy (a penicillin allergy is not one).",
+"Not all CT uses contrast: a CT head is without, and a CT for a renal stone (CT KUB) is usually without.",
+"**MRI:** a pacemaker, a device or other metal makes it unsafe. Pregnancy matters for ionising tests.",
+"Anticoagulation for an invasive test.",
+"**IR(ME)R:** the request must justify the exposure to ionising radiation. The question and the differential are that justification.",
+"**Read all the notes.** The scan may already have been done (do not request it again), or a later entry may reveal a new red flag that changes the test you need (a late note of reduced anal tone changes a CT into an urgent MRI spine)."
 ]
 }
 ],
 "tips": [
-"Ask a question; don't just list symptoms.",
-"IR(ME)R: the request must justify the radiation dose — give enough for that."
+"Open with the test, then the story: context, concern, question.",
+"Include only the relevant background. Occupation, hometown and social detail that do not change the question are distractors.",
+"Where this comes from: the school’s written-paper form and grid, and peer and FY2 teaching. The written paper is discontinued, but the form is the same; use it for the shape."
 ]
 }
 }
