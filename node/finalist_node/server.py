@@ -45,7 +45,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from . import auth, config, dfs
-from . import voice_setup, tunnel, worked, cse_clips, cse_mark
+from . import voice_setup, tunnel, worked, cse_clips, cse_mark, endpoint
 from . import stations as sim
 from . import moderation
 
@@ -470,7 +470,10 @@ class Handler(BaseHTTPRequestHandler):
         token = h[7:] if h.startswith("Bearer ") else ""
         if not token:
             token = (urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query).get("access_token") or [""])[0]
-        return auth.who(token, CFG)
+        w = auth.who(token, CFG)
+        if w and w.owner:                  # the node keeps its own address on the owner's record (endpoint.py)
+            endpoint.owner_seen(w, token, auth._expiry(token))
+        return w
 
     def body(self):
         n = int(self.headers.get("Content-Length") or 0)
@@ -1147,7 +1150,8 @@ def main():
     if s.get("email"):
         log(f"still shared with {s['email']} for {max(0, int((s['until'] - time.time()) / 60))} more minutes", screen=False)
     if CFG.get("tunnel", True):
-        tunnel.start(CFG["port"], CFG["data"], log)
+        endpoint.setup(CFG, tunnel.URL, log)
+        tunnel.start(CFG["port"], CFG["data"], log, on_url=endpoint.ensure)
     threading.Thread(target=share_reaper, daemon=True).start()
     if CFG.get("open_window", True) and "--no-window" not in sys.argv:
         import webbrowser

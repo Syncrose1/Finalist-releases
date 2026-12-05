@@ -63,7 +63,7 @@ def _die_with_us():
         pass
 
 
-def start(port, data_dir, log):
+def start(port, data_dir, log, on_url=None):
     """Keep a quick tunnel up for http://127.0.0.1:<port>, restarting it if it drops."""
     def run():
         wait = 5
@@ -81,6 +81,11 @@ def start(port, data_dir, log):
                         URL.update(url=m.group(0), at=time.time(), error=None)
                         log(f"reachable from anywhere at {m.group(0)} (a Finalist sign-in is still needed)")
                         wait = 5
+                        if on_url:             # save the new address to the owner's record now, if a session allows
+                            try:
+                                on_url()
+                            except Exception:
+                                pass
                 p.wait()
                 URL.update(url=None, error=f"the tunnel stopped (code {p.returncode})")
             except Exception as e:
