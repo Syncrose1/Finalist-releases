@@ -470,10 +470,21 @@ class Handler(BaseHTTPRequestHandler):
         token = h[7:] if h.startswith("Bearer ") else ""
         if not token:
             token = (urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query).get("access_token") or [""])[0]
-        w = auth.who(token, CFG)
+        try:
+            w = auth.who(token, CFG)
+        except auth.Unavailable as e:
+            log(f"couldn't check a sign-in with Supabase ({e}); asked the device to try again", screen=False)
+            self._auth_down = True
+            return None
         if w and w.owner:                  # the node keeps its own address on the owner's record (endpoint.py)
             endpoint.owner_seen(w, token, auth._expiry(token))
         return w
+
+    def no_session(self):
+        """401 for a missing or rejected session; 503 when Supabase couldn't be asked, so the device retries."""
+        if getattr(self, "_auth_down", False):
+            return self.send_json(503, {"error": "The node couldn't check your sign-in just now (a slow connection on its computer). Trying again.", "retry": True})
+        return self.send_json(401, {"error": "Sign in with your Finalist account."})
 
     def body(self):
         n = int(self.headers.get("Content-Length") or 0)
@@ -567,7 +578,7 @@ class Handler(BaseHTTPRequestHandler):
                                         "ranking": circuit() is not None, "revise": revise_up()})
         w = self.who()
         if not w:
-            return self.send_json(401, {"error": "Sign in with your Finalist account."})
+            return self.no_session()
         if path == "/v1/me" and not CFG["owner_id"] and self.from_app():
             # Finalist Desktop (4 Nov 2026): the account signed in to the app's own window owns the node it
             # started; no code to type. Only that window (same origin, this PC, a node the app started).
@@ -702,7 +713,7 @@ class Handler(BaseHTTPRequestHandler):
             return self.send_json(400, {"error": "bad json"})
         w = self.who()
         if not w:
-            return self.send_json(401, {"error": "Sign in with your Finalist account."})
+            return self.no_session()
         if path == "/v1/pair":
             return self.pair(b, w)
         if path.startswith("/v1/revise/"):
