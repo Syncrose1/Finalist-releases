@@ -958,7 +958,9 @@ class Handler(BaseHTTPRequestHandler):
         try:
             if what == "start":
                 x = by_id.get(b.get("id"))
-                if not x or x["kind"] not in KINDS:
+                if not x:                          # a station newer than this node's copy of the cards (5 Dec 2026)
+                    raise KeyError("This node doesn't know that station yet: it's newer than your Finalist Desktop. Update the app (run the install line again) and try again.")
+                if x["kind"] not in KINDS:
                     raise KeyError("Claude can only run history, communication, examination and film stations.")
                 # one of you at a time on the owner's Claude: a friend's live share comes first (27 Oct)
                 if w.owner and share_live():

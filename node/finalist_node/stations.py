@@ -235,6 +235,22 @@ CORE:
 # patient reacts, and the examiner gives a finding only when the step that reveals it is performed. The
 # case keeps the same fields, read differently: "script" holds the findings step by step, "cue" how the
 # patient reacts (pain, discomfort), "opening" how they greet the candidate.
+# Half of real finals examination stations have no positive findings (5 Dec 2026, Raahat): the candidate is
+# marked on the routine and on presenting a normal examination confidently. Every patient, normal or not, is
+# a stable volunteer who can be examined by students all day.
+STABLE = ("The patient is a volunteer chosen because they are entirely stable: comfortable at rest, able to sit, lie, "
+          "stand and walk as the routine needs, and well enough to be examined and moved by students all day. Nothing "
+          "acute, nothing that would need treatment during the station.")
+EXAM_ABNORMAL = ("Write the patient a real finals station would have. " + STABLE + " They have a chronic condition, "
+                 "showing typically 3-6 positive findings that fit one coherent diagnosis, the discriminating ones that let "
+                 "a good candidate name it, at finals level.")
+EXAM_NORMAL = ("This case is a NORMAL examination, as about half of real finals examination stations are. " + STABLE +
+               " The brief may still give a reason for the examination (a check-up, a resolved symptom, a risk factor such "
+               "as diabetes), but every step finds nothing abnormal: state each as normal. The diagnosis field says "
+               "'Normal examination' and names what the brief might have led a candidate to expect. The mark scheme "
+               "rewards a complete routine and a confident, concise presentation of a normal examination, without "
+               "inventing signs.")
+
 CASE_PROMPT_EXAM = """Write one fresh case for this NARRATED physical examination station: the candidate examines a simulated patient and says aloud each step as they do it; the examiner tells them what each step finds.
 
 STATION: {title} (examination)
@@ -247,7 +263,7 @@ Return exactly this JSON:
   "brief": "The door note: setting, who the patient is and why they're here (one line of history), and the task (e.g. 'Examine Mr X's cardiovascular system. Present your findings to the examiner.'). Second person. Under 70 words. Never give away the findings.",
   "person": {{"name": "", "age": 0, "sex": "female|male", "who": "the patient", "manner": "how they come across, in a line"}},
   "opening": "How the patient greets the candidate and anything they say unprompted (one line).",
-  "script": "THE FINDINGS, step by step, following the routine in the notes, section by section: for each step what the candidate finds, specific and quantified as an examiner would state it (e.g. 'Hands: clubbing; no splinter haemorrhages; capillary refill 2 s. Radial pulse 88, irregularly irregular; no radio-radial delay.'). Every step not abnormal is stated as normal. Write the patient a real finals station would have: a stable volunteer with a chronic condition, showing typically 3-6 positive findings that fit one coherent diagnosis, the discriminating ones that let a good candidate name it, at finals level. Never stack every sign in the textbook (a real patient has some, not all); no sign the station couldn't show without special equipment (e.g. Kayser-Fleischer rings need a slit lamp). 150-350 words.",
+  "script": "THE FINDINGS, step by step, following the routine in the notes, section by section: for each step what the candidate finds, specific and quantified as an examiner would state it (e.g. 'Hands: clubbing; no splinter haemorrhages; capillary refill 2 s. Radial pulse 88, irregularly irregular; no radio-radial delay.'). Every step not abnormal is stated as normal. {findings_rule} Never stack every sign in the textbook (a real patient has some, not all); no sign the station couldn't show without special equipment (e.g. Kayser-Fleischer rings need a slit lamp). 150-350 words.",
   "cue": "How the patient reacts during the examination: where it hurts and how they show it, anything they need (e.g. 'Winces and guards on palpation of the right upper quadrant; breathless lying flat, so prefers to sit up at 45°'). One or two lines.",
   "diagnosis": "The unifying diagnosis the findings point to, plus the key differentials.",
   "critical": ["Usually none; at most one pass/fail item: a patient-safety miss in THIS case (e.g. not asking about pain before palpating a tender abdomen); else empty"],
@@ -469,7 +485,8 @@ def start(model, data, station, entry, emit, voice=False):
     if seen:
         variety += " Don't repeat these earlier cases for this station: " + " | ".join(seen)
     if station["kind"] == "exam":
-        prompt = CASE_PROMPT_EXAM.format(title=station["title"], notes=_notes(entry), variety=variety, core=_core("exam"))
+        prompt = CASE_PROMPT_EXAM.format(title=station["title"], notes=_notes(entry), variety=variety, core=_core("exam"),
+                                         findings_rule=EXAM_NORMAL if random.random() < 0.5 else EXAM_ABNORMAL)
     else:
         prompt = CASE_PROMPT.format(title=station["title"], kind=station["kind"], notes=_notes(entry),
                                     variety=variety, core=_core(station["kind"]))
@@ -743,6 +760,7 @@ How the patient reacts: {c.get('cue')}
 Each reply is ONE of the two, and starts with exactly "PATIENT:" or "EXAMINER:".
 - When the candidate speaks to the patient (introductions, consent, "any pain?", instructions like "take a deep breath"), reply as the PATIENT: a short, natural line, in character, everyday British English. Say if something hurts. Follow instructions without commentary.
 - When the candidate performs or describes an examination step, reply as the EXAMINER with ONLY what they specifically looked for or tested, from the findings: you don't ask, you don't get. "I'm checking the capillary refill" gets the capillary refill and nothing else; "I'm looking for clubbing" gets clubbing, not the rest of the hands. Give each sign they name, specific and brief ("On palpation, the apex beat is displaced to the 6th intercostal space, anterior axillary line."). Never volunteer a sign they didn't name, even one in the same part of the body, and never a hint of what to do next. A sign they name that the findings don't mention is normal. If they name only a region or a broad step without saying what they're looking for ("I examine the hands", "I look at the chest"), ask: "What are you looking for?" From the end of the bed, give only the patient's general appearance in a line, plus anything around the bed they say they're looking for. If a step would hurt the patient, you may add how the patient reacts, in the examiner's words ("The patient winces.").
+- If the candidate's line needs no answer from anyone, stay quiet: reply with exactly "EXAMINER: (silent)" and nothing else. That is: washing hands or putting on gloves, saying what they are about to do before doing it, thinking aloud, positioning or exposing the patient once they've asked, or anything else a real examiner would simply watch. A step that tests or looks for something always gets its finding, even a normal one ("Normal." or "No abnormality."), so the candidate knows it was done.
 - If the candidate says they've finished, or turns to present, reply as the EXAMINER: "Thank you. Please present your findings." Never teach, praise, mark or step out of the station.{heard_note(sim, "the room")}{body_map.exam_rules(sim)}
 Reply with only the next line, starting with PATIENT: or EXAMINER:."""
 
@@ -875,6 +893,27 @@ def say(sim_id, text, on_text, event=None, on_role=None, on_map=None, debug=Fals
     if words:
         on_text = words.feed
 
+    SILENT = "(silent)"
+    hold, quiet, announced = [""], [False], [False]
+
+    def out(t):
+        """The room's words after its label: held while they could still be the silent token."""
+        if quiet[0]:
+            return
+        if room:
+            hold[0] += t
+            h = hold[0].lstrip()
+            if h and SILENT.startswith(h.lower()[:len(SILENT)]) and len(h) <= len(SILENT):
+                if h.lower() == SILENT:
+                    quiet[0] = True
+                return
+            t, hold[0] = hold[0], ""
+            if not announced[0]:
+                announced[0] = True
+                if on_role and role[0]:
+                    on_role(role[0])
+        on_text(t)
+
     def stream(t):
         said[0] = True
         if lead[0] and role[0] is not None:       # the words straight after the label, without its space
@@ -887,20 +926,16 @@ def say(sim_id, text, on_text, event=None, on_role=None, on_map=None, debug=Fals
             m = re.match(r"\s*(PATIENT|EXAMINER)\s*:\s*", head[0], re.I)
             if m:
                 role[0] = m[1].lower()
-                if on_role:
-                    on_role(role[0])
                 rest = head[0][m.end():].lstrip()
                 if rest:
                     lead[0] = False
-                    on_text(rest)
+                    out(rest)
             elif len(head[0]) > 14:               # no label: the examiner narrates
                 role[0] = "examiner"
-                if on_role:
-                    on_role(role[0])
                 lead[0] = False
-                on_text(head[0].lstrip())
+                out(head[0].lstrip())
             return
-        on_text(t)
+        out(t)
     with LOCK:
         live = (LIVE.get(sim_id) or {}).get(who)
     try:
@@ -922,12 +957,26 @@ def say(sim_id, text, on_text, event=None, on_role=None, on_map=None, debug=Fals
             raise
     if reply is None:                               # no live process: one call with the whole transcript, as before
         reply = ask(sim["model"], system, prompt, on_text=stream)
+    if room and not quiet[0]:                     # what the stream still holds when the reply ends
+        if role[0] is None and head[0].strip() and head[0].strip().lower() != SILENT:
+            role[0] = "examiner"                  # a short reply with no label never reached the 14 characters
+            hold[0] = head[0].lstrip()
+        if hold[0].strip() and hold[0].strip().lower() != SILENT:
+            t, hold[0] = hold[0], ""
+            if not announced[0]:
+                announced[0] = True
+                if on_role and role[0]:
+                    on_role(role[0])
+            on_text(t)
     if words:
         words.flush()
     reply = body_map.strip(reply)
     if room:
         reply = re.sub(r"^\s*(PATIENT|EXAMINER)\s*:\s*", "", reply, flags=re.I)
         who = role[0] or "examiner"
+        if quiet[0] or reply.strip().lower() == SILENT:   # the room watched: nothing said, nothing kept
+            _persist(sim)
+            return who
     sim["turns"].append({"who": who, "text": reply, "at": time.time(), **({"map": steps} if steps else {}), **({"debug": True} if debug else {})})
     _persist(sim)
     return who
