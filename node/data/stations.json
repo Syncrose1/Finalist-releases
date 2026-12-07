@@ -5460,6 +5460,17 @@
 "Process (MHRA, January 2026): an Acknowledgement of Risk Form and the BAD patient video before starting; a second prescriber is no longer needed for under-18s."
 ],
 "source": "BNF (isotretinoin); MHRA/CHM advice 2019, 2020, Oct 2023, Oct 2025, Jan 2026"
+},
+{
+"topic": "Travelling with insulin",
+"about": "Holidays and long-haul flights",
+"points": [
+"Take **two to three times** the usual insulin, medicines and supplies; a **doctor’s letter**, a prescription sheet, a diabetes ID card, and travel insurance (Diabetes UK).",
+"Keep insulin, supplies and hypo treatment in **hand luggage**, never the hold; split supplies between bags if travelling with someone; check the airline’s rules, especially for a pump or sensor; ask for a pat-down rather than removing a device (Diabetes UK).",
+"Heat damages insulin (brown, or cloudy when it should be clear: don’t use it): keep it cool in a fridge or cool bag, not touching ice blocks; never use insulin that has frozen (Diabetes UK).",
+"Time zones: agree the dose and timing plan with the diabetes team before travelling; pumps may need their clock changing. Sick day rules apply abroad; some countries report glucose in mg/dL (Diabetes UK)."
+],
+"source": "Diabetes UK: Travel and diabetes"
 }
 ],
 "pitfalls": [
@@ -11720,6 +11731,30 @@
 "**Jargon** (*LARC, UKMEC, progestogen*) with no plain translation.",
 "**No follow-up or contact plan**, or telling her what to choose."
 ]
+}
+],
+"knowledge": [
+{
+"topic": "Enzyme-inducing drugs and hormonal contraception",
+"about": "The pill, patch, ring, implant and emergency pill can fail",
+"points": [
+"The drugs: **carbamazepine, oxcarbazepine, eslicarbazepine, phenytoin, phenobarbital, primidone, topiramate, rifampicin, rifabutin, efavirenz, nevirapine, ritonavir, St John’s wort** (BNF). Always take a drug history including herbal products before prescribing contraception.",
+"Combined pill, patch or ring: switch to a method enzyme inducers don’t affect (**copper IUD, levonorgestrel IUD or the injection**) for the treatment and **4 weeks after**. Short courses (2 months or less, not rifampicin or rifabutin): continuing with **condoms** for the treatment and 4 weeks after may be considered. **Rifampicin or rifabutin: always an alternative method** (BNF, from CoSRH).",
+"Progestogen-only pill: the same rule (an unaffected method, or condoms for a short course), for at least 4 weeks after (BNF).",
+"Emergency contraception: offer a **copper IUD**; if declined, a **higher dose of levonorgestrel** (BNF).",
+"A teratogenic enzyme inducer (e.g. carbamazepine, topiramate): a **copper or levonorgestrel IUD** is preferred; the pill and implant are not recommended (BNF, FSRH).",
+"St John’s wort: avoid with any hormonal contraception (MHRA)."
+],
+"source": "BNF: Contraceptives, interactions (from CoSRH Drug Interactions with Hormonal Contraception, 2022); MHRA"
+},
+{
+"topic": "Antibiotics and the pill",
+"about": "The usual question, and the usual answer",
+"points": [
+"Antibiotics that don’t induce liver enzymes (amoxicillin, doxycycline and most others): **no extra precautions** with hormonal contraception, including emergency contraception, unless **vomiting or diarrhoea** affects absorption of the pill. Patient leaflets may still say otherwise (BNF, from CoSRH).",
+"The exceptions are the enzyme-inducing antibiotics **rifampicin and rifabutin** (above)."
+],
+"source": "BNF: Contraceptives, interactions (CoSRH)"
 }
 ]
 },
