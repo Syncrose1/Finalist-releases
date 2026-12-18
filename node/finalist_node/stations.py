@@ -1529,15 +1529,37 @@ STORY = {
 }
 
 
+# An examination's patient has no story to tell (18 Dec 2026, Raahat: "the patients don't quite get scripts, do
+# they"): they are examined. Their notes say how to be examined and how to react; the examiner holds the findings, and
+# the mark scheme is a checklist in the order of the routine.
+PEER_ADDENDUM_EXAM = """
+
+THIS CASE IS FOR STUDENTS PRACTISING TOGETHER, IN PERSON: one is the candidate, one is the patient being examined, one examines with the checklist and gives the findings. The patient has NO story to tell: in an examination station the candidate examines them, and the examiner gives the findings. So also return:
+"actor": the notes for the student playing the patient, in the second person, in short plain lines:
+  "first_words": how they greet the candidate (one short line);
+  "story": 3-5 lines on HOW TO BE EXAMINED: the positions they can and can't take, where it hurts and how to show it when that part is touched or moved, any movement they can't do or do only partly, and anything that makes them uncomfortable (e.g. lying flat). Nothing about the history;
+  "only_if_asked": 0-3 one-line answers for a quick question the candidate might ask (e.g. "Pain: started two days ago, worse on walking"); empty if none are needed;
+  "cue": the reaction, as they show it (the same as "cue" above);
+  "cue_when": the step at which they show it (e.g. "when the right upper quadrant is pressed");
+  "feelings": how they come across, in a line;
+  "never_volunteer": [] (always empty: there is nothing to withhold);
+  "asks": [] or one question they ask at the end (e.g. "Is it serious?").
+Order the mark scheme as a checklist to follow along with: the opening core items, then this examination's steps in the order of the routine and the key signs, then the closing core items.
+"examiner_answers": one expected answer for each examiner question, in the same order: what a well-prepared final-year student should say, as short points the examiner can check against at a glance, separated by "; ". UK practice only, with the exact threshold where the question turns on it. Where more than one answer is acceptable, say so. Never guess a number: give the principle instead."""
+
+
 def _peer_prompt(station, entry, variety):
     kind = station["kind"]
     if kind == "exam":
-        p = CASE_PROMPT_EXAM.format(title=station["title"], notes=_notes(entry), variety=variety, core=_core("exam"))
+        p = CASE_PROMPT_EXAM.format(title=station["title"], notes=_notes(entry), variety=variety, core=_core("exam"),
+                                    findings_rule=EXAM_NORMAL if random.random() < 0.5 else EXAM_ABNORMAL)   # as a Claude run
     elif kind in ("procedure", "management"):
         p = CASE_PROMPT_TASK.format(what="practical procedure" if kind == "procedure" else "clinical management",
                                     title=station["title"], kind=kind, notes=_notes(entry), variety=variety, core=_core(kind))
     else:
         p = CASE_PROMPT.format(title=station["title"], kind=kind, notes=_notes(entry), variety=variety, core=_core(kind))
+    if kind == "exam":
+        return p + PEER_ADDENDUM_EXAM
     return p + PEER_ADDENDUM.format(who="the patient (or the person in the room)", story=STORY[kind])
 
 
